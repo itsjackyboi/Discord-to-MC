@@ -865,3 +865,103 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 <Alistair, a Drunk Philosopher> The Six don't exist. They're a story the Isles tell to feel less alone. The monument is six stone men and a goat, and the goat's the only real one.
 
 <Philippa, a Pastry Chef> Hunk the Monk and Mr. BBL are brothers separated at birth. The cheekbones. The dignity. The build.
+
+<Hobb, a Shell Tavern Regular> Old Salty told me about the one-eyed man who pulled him out the harbor as a boy. Then he cried. Then he told me if I repeat it he'll drown me himself. So I'm only telling you.
+
+<Wynn, a Coin Diver> Every Red Gold I dive for the captains' coins same as Salty did. I've never once been grabbed by a cold hand. I'm starting to think he just wanted to be special.
+
+<Pruella, a Retired Barmaid> Salty's mum dropped a whole tray when he described that old man to her. I worked the next shift. Took me an hour to get the glass out of the floorboards. Nobody ever thanks the next shift.
+
+<Doddry, a Vanity Street Sweeper> The Dickstein boy runs past my broom every morning, same route, Vanity to Apostle. I timed him once. Two minutes fifty one. Kid looks like he's being chased by something only he can see.
+
+<Halvard, a Providence Guard> Everyone knows Obvius Dickstein had one son. That's what the records say. Funny thing is, the records were rewritten the same week his wife passed. I don't get paid enough to wonder about that.
+
+<Imelda, a Travelers Inn Laundress> There's a door in the Inn cellar that nobody has a key for. Some nights I hear running down there. Not walking. Running. Like someone's late for something.
+
+<Hux, a Providence Shopkeeper> Dickstein owns half the shops on Vanity Street and not one customer walks through them. A man doesn't stay that rich selling nothing. He's selling something. Just not in the shops.
+
+<Benny's Bookie, a Yucky Yen Regular> Two fighters, one vial of the original Clockheart Tonic, only one walks off the Yen. Every fortnight. And the purse is always paid in full, which is how you know someone rich is worried.
+
+<Oona, a Sake Pourer> Benny Blogun never trades a bottle twice through the same port and he still turns a profit. You don't get lucky like that. You get a submarine.
+
+<Taro, a Retired Sumo> They call me fat and freaky. I call it a living. Wrestled four seasons on the Yucky Yen and never lost my footing once. You try grappling on a bar that drifts.
+
+<Snibbs, a Hook Sub Engineer> I am not allowed to say whose crates we carry in the hold. I am allowed to say the Yucky Yen keeps our mobile taverns topped up for free. Draw your own conclusions.
+
+<Dory, a Sewer Ratcatcher> Timmy Twococks says he left Westpint because he missed the sea. Westpint's got the sea. He also said he left because of his mother. Then a debt. Then a duel. Man has more pasts than I have rats.
+
+<Murk, a Hog's Hog Doorman> The password to the Hog's Hog changes weekly. The smell does not. If you can find it with your nose, you're welcome inside.
+
+<Odgar, a Fenwick Woodcutter> Went up to Yovern's Aelder to sell the treeToppers some lumber. They looked at me like I'd tracked in dog mess. Turns out I'd tracked in dirt. Same thing to them, I suppose.
+
+<Twigsy, a Hollowborn Exile> Touched the ground once on a dare. Had to spend a fortnight in the Sapwell drinking the cleansing brew before anyone would share a branch with me. Worth it. The ground was nice.
+
+<Thane, a Botanist> Every other Aelder in the world rotted out and fell over. Yovern's is the last one standing. And the people living in it built a tavern right in the trunk. If I were a dying tree I'd be offended.
+
+<Fenella, a Squirrel Breeder> The treeToppers breed squirrels the size of goats. I asked to buy a breeding pair. They said only if I could carry them up without touching soil. I'm still thinking it over.
+
+<Grisel, a Trapper> That pig-faced fella Exavian sells fortunes that come true about one in three. I bought five. Two came true. I'm told I got a good deal.
+
+<Rolf, a Tavern Heckler> Heckle the pig man by Sackbeard's, wake up with a frog where your pride used to be. I'm told it wears off. I'm told a lot of things.
+
+<Hesper, an Apothecary> Three men in a week came to me for a cure for frog-cock. Same story every time. They all heckled the pig. I've started charging double. They have no leverage.
+
+<Bettany, a Head Bar Serving Girl> Ol' Cummer says he's building a theatre next to the Head. First show is going to be about how Jasper bribed him off the Windsunk Council. Second show, same story, louder.
+
+<Kipper, a Shanty Pickpocket> A mystery man handed Ol' Cummer the deed to the Head and Cummer never asked who. That's how you know he's a pirate. A sensible man would worry about the favor. A pirate just opens a bar.
+
+<Morty, a Windsunk Clerk> Captain Jasper never bought a single vote. He bought the drinks for every man who voted. Completely different. Probably. I'll check with Jasper.
+
+<Ilse, a Shanty Landlady> Bingo says the paintings in his attic are masterpieces. Bingo is mostly blind. Nobody has the heart to tell him one of them is a map of Roto with a duck drawn on it.
+
+<Nubbin, a Shanty Errand Boy> Old Bingo pays me a copper to describe his paintings to him every week. I describe them different every time. He cries every time. Best job in Shanty.
+
+<Rudd, a Providence Fishmonger> The dock-hand down at Marrick's keeps staring at the Gilded Widow every time she slips out at midnight. Kid wants to be a pirate. Kid also wants to know how his ducket stocks are doing. Pick one.
+
+<Fennick, an Exchange Broker> Had a sardine boy ask me if piracy counts as a diversified portfolio. I said only if you plunder in more than one sector. He wrote it down.
+
+<Grettel, a Net Mender> They say the Kraken of Narragansett Deep sank the Sorrowful Margaret 'cause the crew was too handsome. I've seen the men on our docks. We are perfectly safe.
+
+<Ansel, a Bilge Boy> Heard her singing past the breakwater last night. Low voice, like warm rum. Unbuttoned my shirt before I knew what I was doing. Captain made me scrub the deck till I forgot the tune.
+
+<Dobbs, a Mule Skinner> Prejac's been talkin' up a horse uprising behind the post office. Says no ball of another man should ever touch a horse's back again. The mules haven't decided which side they're on yet.
+
+<Wilhelmina, a Stablehand> All the horses in my stable stopped eating the oats I bring 'cause they heard Pilsner named one of them Pegbutt. They're not on strike, they told me. They're "in mourning."
+
+<Ambrose Pettle, a Postal Clerk> Prejac delivered Bonehardy's letter to me with his teeth and then spat on it. It was still faster than any other delivery this year. Hard to file a complaint.
+
+<Bastien, a Wind Farm Hand> Guster won't stop talking to the West Wind about some girl named Eros who went to tend her sick sister. West Wind doesn't answer him. Neither did Eros, from what I gather.
+
+<Ysolde, a Wolendi Housekeeper> Gale talks to fauns. Guster talks to the wind. Their mother just wanted one son who talks to her.
+
+<Barty Fizz, a Gyntonick Tavernkeep> Jack Anqoak's brother Rum still drinks at my pub. Got beaten senseless by the Imperial Navy for a purse Jack stole. Jack got a crown. Rum got a limp. Rum says the scarf was ugly anyway.
+
+<Vos, an Imperial Navy Deserter> The Commodore still wants his copper scarf back. Not the coin. The scarf. Says it was his mother's. Jack wears it to formal dinners.
+
+<Ivy, a Drycup Forager> Drycup Forest is full of beasts that eat you every night. The Six walked through it and kept getting back up. Locals still argue whether they're blessed, cursed or just too drunk to stay dead.
+
+<Grubwick, a Treasure Hunter> Gilligan Rape put a bounty on Seamus Bonehardy's head and pays it out of a chest he can't sit near anymore. Twelve expeditions and he finally found gold. Lost his best tool doing it.
+
+<Lottie, a Postmistress> Bonehardy writes letters to his mum every few weeks and stuffs them in random mailboxes. His mum's been dead for years. We've got a whole drawer of them. Nobody can bring themselves to burn it.
+
+<Tibbs, a Bait Seller> King Guinnie showed me his worm. Said it was named Clancy and it came with him through the woods. I asked how long he's had it. He said "since Clancy." I didn't follow up.
+
+<Rook, an Inn Cook> There was a tavern out east doing a roaring trade in human stew until a drunk lad wandered in, survived two doses, and chased a green frog right through their wall. Guinnie still doesn't know he shut them down.
+
+<Tobble, a Donkey Breeder> Guinnie walked to Bar Bastion alone with his donkey Circ over the icy cliffs because he slept through the boat. Most loyal donkey I've ever heard of. Also the only donkey I've heard of who gets cuddled every night.
+
+<Nils, a Roto Hawker> Japes says he drinks everything but an IPA. Swear to the gods I saw the Southern Bellows lot try to sell him one on the dock. I've never seen a man draw his sword so fast at a beverage.
+
+<Ozzie, a Stormveil Deckhand> Them Bellows folk fly over our ships on steam gliders, hissing like kettles. Captain says not to wave. Last fella who waved got a crate of Ale Beans dropped on him.
+
+<Gwen, a Customs Inspector> Asked a Bellows trader who the Pale was these days. He just went "ooooo" for about a minute. Either that was a name or a threat. I stamped his papers either way.
+
+<Scrimshaw, an Orchenk Scavenger> Sold a glowing gear out of the Orchenk Factory at the Roto market last month. Buyer paid triple and asked if I had any more. I said no. Truth is I've got a bucket of the stuff and a green rash I can't explain.
+
+<Brunhaven, a Stout Merchant> Constable Jökulsson still won't let a man into Bar Bastion unless he reeks of stout. I tried bathing in it. Got in. Lost three customers on the trip home from the smell alone.
+
+<Lars, a Bjor Hjarta Exile> The Six killed the Whispering Deep and Jökulsson banished them for it. Wanted the kill for himself. In my people's tongue we have a word for that and it is also the word for a small sausage.
+
+<Ainsley, an Olympic Groundskeeper> Hermes Foot just hangs over the stadium in the clouds and only winners can get a drink up there. I've been mowing that field for nine years. Still parched.
+
+<Mopsy, an Owe Block Newsie> The Beer Below sits right under the Owblock Chronicle offices. That's why the paper's been so bitter lately. It's IPA fumes coming up through the floor.
