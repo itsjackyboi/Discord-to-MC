@@ -1,12 +1,29 @@
 name: Pintland Gossip
+
+# GitHub runs scheduled workflows hours late, so the schedule doesn't set the
+# rumor timing. Each run stays up for about 5 hours, bot.py posts every 15-30
+# minutes, and then the run starts the next one. The schedule is only a backup
+# that restarts the chain if a run fails.
+# To stop the rumors, disable this workflow in the Actions tab, then cancel the
+# current run.
 on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
 
+permissions:
+  contents: read
+  actions: write # to start the next run
+
+# Only one run posts at a time. Extra runs wait their turn.
+concurrency:
+  group: pintland-gossip
+  cancel-in-progress: false
+
 jobs:
   gossip:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
@@ -23,3 +40,8 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python bot.py
+
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run gossip.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
