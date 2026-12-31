@@ -1,9 +1,9 @@
 name: Pintland Gossip
 
 # GitHub runs scheduled workflows hours late, so the schedule doesn't set the
-# rumor timing. Each run stays up for about 5 hours, bot.py posts every 15-30
-# minutes, and then the run starts the next one. The schedule is only a backup
-# that restarts the chain if a run fails.
+# rumor timing. Each run stays up for about 5 hours, bot.py posts at the times
+# set at the top of that file, and then the run starts the next one. The
+# schedule is only a backup that restarts the chain if a run fails.
 # To stop the rumors, disable this workflow in the Actions tab, then cancel the
 # current run.
 on:
