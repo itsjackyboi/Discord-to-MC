@@ -966,45 +966,25 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Mopsy, an Owe Block Newsie> The Beer Below sits right under the Owblock Chronicle offices. That's why the paper's been so bitter lately. It's IPA fumes coming up through the floor.
 
-<Maudie, a Tankard Dishwasher> The Six carved their names into the Tankard wall. Pilsner spelled his wrong. Then he insisted the wall was wrong.
-
 <Old Salty> I seen kings, cardinals and krakens, and the only one of 'em ever paid his fuckin' tab was the kraken.
 
-<Hodge, a Ditch Digger> Barley Road's been one mile from finished since Drake got banished. I know because I'm the one standing at the end of it with a shovel.
-
 <Lark, a Shanty Fiddler> Whorehey sang one ballad at the Alamo last night and two men who'd sworn to kill each other split a plate of tacos. They're back to killing each other today. Good song, though.
-
-<Crumb, a Baker's Boy> Buke came in for one loaf and left having fixed the oven, the door and my parents' marriage. Forgot the loaf.
 
 <Wenna, a Castle Seamstress> I let out Mr. BBL's trousers every season. I've asked for a bigger budget. The council said the fabric speaks for itself.
 
 <Tolly, a Bond Collector> I went to town hall to collect on an Aleforge Bond. The mayor's chair had a coat on it. I spoke to the coat for ten minutes. It made some good points.
 
-<Dunmore, a Roto Warehouseman> Mao Zedingdong's crates come in at night and go out before dawn. I don't look inside. I did once. I don't look inside.
-
 <Sister Maren, a Providence Apostle> I dozed off during the third prayer. Four seconds. I saw a meadow. Do not tell Sister Bertha about the meadow.
 
 <Sister Bertha> Somebody saw a meadow. I have a list of suspects and it is alphabetical.
 
-<Quen, a Stormveil Rigger> The Albatross ran out of West Wind over the Breakbacks last keg. We all blew on the sails. Captain logged it as "crew morale exercise."
-
 <Harl, a Cumstead Scarecrow Mender> John Rump asked me why the wheat won't grow. I said have you tried watering it. He wrote that down like I'd handed him scripture.
-
-<Bucket> Bucket counted the steps at the castle! There are a hundred and thirty eight! Bucket has been told to stop counting things!
-
-<Isaac, a Library Porter> Jack Anqoak still has eleven books out from the Hoegaarden stacks. The fine is now larger than the Aleforge debt. Nobody wants to be the one to tell him.
 
 <Peg, a Boner Bar Regular> First round's always free at the Boner Bar. I've been leaving and coming back in through the same door for nine years.
 
 <Mr. Nevahadda Boner> Free first round, that's my rule. There's a woman with a different hat every ten minutes. I know it's her. It's a good hat collection.
 
-<Orla, a Lighthouse Sweeper> The lighthouse is a kraken's tooth, everyone knows that. What they don't tell you is some nights it aches.
-
-<Jem, a Cooper's Apprentice> Guinnie got lost inside the Tankard. It's one room.
-
 <Tansy, a Fenwick Edge Weaver> A Veilwalker traded me a fishing rod for a promise to sing to my garden. I can't sing. The carrots came up early just to make it stop.
-
-<Drummond, a Militia Sergeant> The Aleforge Militia's ready for anything. There's seven of us. One's on holiday. One's a goat.
 
 <Cpt. Lincoln Dillydally> The flag was raised at dawn, lowered at dusk, and saluted by nobody. The Color Guard endures.
 
@@ -1014,69 +994,25 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Sheriff Edward Cocaine> I arrested a man for loitering. He told me I've no authority. I told him to loiter somewhere else then. He did. Justice.
 
-<Belinda, a Municipal Typist> Sheriff Cocaine has one jail cell and he sleeps in it. Says it's the only place in Old Municipal with a decent lock.
-
-<Freddy Hog> This one's named Duchess. She's quick, she's clever, and she can open doors. I didn't teach her that. That's why she's half price.
-
-<Marsh, a Hog Buyer> I bought a hog off Freddy Hog last Mooringday. It looked at my accounts and shook its head. I returned it. It had already told the neighbors.
-
-<Tugller> There is no bar beneath my brother's inn. The password is "there is no bar beneath my brother's inn."
-
 <Billy Ball Buster> My guests keep asking why the floor sings on Grogsnap nights. It's plumbing. It's plumbing that knows all the verses to Sackbeard's Sails.
-
-<Pim, a Bellhop at the Ballbuster Inn> A guest checked in eleven years ago for one night. He went to find the lavatory. We think he found The Last Drop. We still charge the room.
 
 <Lady Edgermire> I healed a man's limp and took his favorite color as payment. He'll not miss it. He can't remember what to miss.
 
-<Corbin, a Patient> The Witch Doctor fixed my cough and asked for my second-best secret. I gave it to her. She laughed for an hour. I'd like it back.
-
-<Samuel Supplebottom> We have never had a late delivery. We have had one early one. The recipient hadn't been born yet. We held it at the desk.
-
 <Quickety Cricket, a Postman> I delivered a letter to a man while he was still writing it. He was very upset about the ending.
-
-<Piggly Wiggly> People ask what the Color Guard guards. The colors. There are three of them. We lost one in the spring.
-
-<Lady Krappenschitz> There is a dripping sound above my bedroom. My husband says rats. Rats do not hum while they paint.
 
 <David Krappenschitz> We employ half this town and what do they do? Drink. I had one glass of wine at the solstice and felt nothing but contempt.
 
-<Dusty Shidiz, a Krappenschitz Footman> Master Krappenschitz has me iron the newspaper. I read it first. He's in it. I burned that page by accident on purpose.
-
-<Tanka Jahari, a Krappenschitz Housemaid> I leave a sandwich on the attic ladder every night. In the morning the plate's back with a small portrait of the sandwich.
-
-<Merle, a Brewers Lane Grandmother> The Hall of Ale feast ran three days last month. Nobody noticed till the next family turned up to host theirs.
-
 <Pocket, a Young Brewer> I'm presenting at Beckoning the New Brews this year. My first batch ate through the barrel. Grandad cried. He said it reminded him of his.
-
-<Hollin, a Keg Roller> There's a keg in the back of the Hall of Ale marked "Do Not Tap Until The King Is Sober." It's three hundred years old.
 
 <Greer, a Tour Guide> I tell visitors Brannock the Drunk won the Trials by accident while trying to walk home. They laugh. Then they meet Guinnie and stop laughing.
 
-<Abner, a Royal Historian> All we know of the Liquor King called Beef is his name. I found a second page about him in the archive. It just says "Beef" again, but bigger.
-
-<Tibalt, a Portrait Restorer> I cleaned the portrait of Ulthar Goldbrew. There's a wine glass painted over in the corner. He never drank a drop, my arse.
-
-<Lorna, a Taprooms Surveyor> Ingram the Hermit was trapped in the Taprooms for centuries and the first thing he asked when they found him was whether it was still his round.
-
-<Dex, a Daori Garrel Chambermaid> Folk book a room above the Taprooms entrance and complain of tapping at night. Polite tapping. Like someone who's waited a long while and doesn't want to be a bother.
-
 <Whit, a Sewer Lamplighter> Oswain O'Fern dug tunnels under every town in the Isles for a war that never came. Now they're full of sewage. I think about that when I'm feeling ambitious.
-
-<Nerys, a Tapestry Mender> The tapestry of Cedric the Vicar's beheading has more smiling faces in it than the one of his coronation.
 
 <Oland, a Schoolmaster> I teach the children the names of all the Liquor Kings. We stop for a drink at the Golden Taps and never reach the Long Thirst. That's historically accurate.
 
 <Pella, a Widow of Aleforge> Mayor Cromwell courted my great-grandmother, her sister, their cousin and the midwife. Same afternoon. Family reunions are complicated.
 
 <Tate, a Gravestone Carver> Scab Plindor II was king for days. They only carved his title on softly. I've been asked to press harder. I charge by the letter.
-
-<Brindle, a Candle Seller> Hilgaard the Wildman was a homeless man who won the crown. They say he wouldn't sleep in the castle. Said it was too quiet and the ale was too far away.
-
-<Fern, an Oracle's Granddaughter> Isadora Beerchelli's last vision was sealed in a bottle and thrown off the pier. If you find it, don't read it. And if you read it, don't tell Pilsner.
-
-<Joan, a Fountain Attendant> A man proposed at the ale fountain last Goldsun. The ring fell in. Six of us went in after it. Nobody looked very hard for the ring.
-
-<Barret, a Well Keeper's Son> I made a wish in the Sackbeard Memorial Well. A voice said "no." I think it was Pilsner. He was down there again.
 
 <Old Salty> They made a holiday o' liquor 'cause some poor bastard washed ashore with a flask. I've washed ashore with a flask forty times. Where's my fuckin' holiday?
 
@@ -1086,11 +1022,7 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Tully, a Shanty Drinker> Beer Day in Shanty. I bought a man a beer. He bought me one. We've been trapped in it for six hours. Neither of us can stop. Send help. Send beer.
 
-<Meg, a Beggars Dance Instructor> The Beggars Dance has nine steps. Nobody in Aleforge has ever reached the seventh standing up.
-
 <Edwy, a Brewmasters Eve Mourner> They say each pint on Brewmasters Eve saves one soul from the Well. Pilsner saved forty last year. There's a lot of confused dead fellows walking about because of that man.
-
-<Sorrel, a Bay Watcher> On the Night of the False Sun we light our pipes and look across at Shanty. Last year someone over there lit one back. Then it went out.
 
 <Dax, a Reformed Ashen Oath Man> The Ashen Oath wants every beast bone in the Isles burned. Bones don't burn easy. Neither do pirates. You learn that early and it's very disheartening.
 
@@ -1098,23 +1030,7 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Cyrus, a Tide Caller> The sea rewards devotion and punishes arrogance. It has asked me to pass that on to Captain Greava in particular.
 
-<Brae, a Shanty Net Boy> There's a Coral-eyed woman under Cutthroat Wharf who'll tell you your future for a biscuit. Mine was "bring more biscuits."
-
-<Muriel, of the Coral-eyed> You all ask what we saw down there. Nobody asks what saw us.
-
-<Handsy's Former Glovemaker> Captain Handsy's Velvet Gauntlet opens any lock on the Isles. He uses it for jars. He says his grip's gone.
-
-<Clove, a Windsunk Cook> Captain Bonkers' jar of teeth rattles before a storm. Last keg it chattered a whole sentence. He won't tell us. He just put on his boots.
-
-<Tag, a Gullet Gang Swabber> Captain Chugga's Brine Tankard fills itself with seawater for all eternity. He drinks it. Nobody's told him he can put it down.
-
 <Welk, a Fogfondler> Captain Jasper steered us through the Drowned Maze blind. I had my eyes open the whole way and I'd rather have been him.
-
-<Red Molly's Quartermaster> The Tidecallers want their sacred spring back. Red Molly says she's still using it. She's keeping turnips cold in it.
-
-<Pike, a Salt Witch> Captain Fentkin wears the Coral Crown to breakfast. If you comment on it you're on oars. If you don't comment on it you're also on oars.
-
-<Lomas, a Wrecked Bottom> Big Mast Greava started as a bilge rat and stole a whole fleet's plunder. He still can't sleep in a bed. We put a puddle in his cabin.
 
 <Sprat, a Harbor Urchin> Old Salty says his pipe's a bit of the great beast's beak. I asked could I hold it. It was warm. It's always warm. He never lights it.
 
@@ -1128,23 +1044,9 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Limpet, a Cliff Diver> Speak the wrong name over the Pour Eternal and your kin drown for all time. So I've stopped introducing my wife at parties, just to be careful.
 
-<Hollowgrim's Last Student> I learned two curses from Hollowgrim. One turns milk. The other also turns milk, but slower.
-
-<Triple Nip> I've been thrown out of the Drinking Dutchman, the Head and the sea. Only one of them was personal.
-
-<Patty Lou, a Boney Bazaar Chef> Squipo picks the ingredients and I cook them. If Squipo growls at it, it goes in the soup for tourists.
-
-<Dabney, a Bazaar Customer> I had the stew at Patty Lou's. I asked what was in it. Her pet put a paw on my hand and shook his head very slowly.
-
-<Bram Oakhollow, a Cooper> I've counted the barrels in Jack Anqoak's Grog Galley. Every one's got Wepple's brand scratched off and a little coral painted on. Badly.
-
-<Glub Tuppus Wepple> The new brew is nearly ready. I've hidden it where Anqoak will never look. Under a book about ethics.
-
 <Anselma, a Goldcoral Investor> I asked Goldcoral for its accounts. They sent me a very handsome bottle of rum and a drawing of a graph going up.
 
-<Percival, a Goldcoral Clerk> There are two sets of books. The Providence set is beautiful. The Roto set is locked in a box, and the box is locked in a crab trap.
-
-<Joss, a Foamrot Scallywag> Captain Anqoak gave us a speech about aggressive mercantilism. We asked what it meant. He said "you'll see," and we robbed a ferry.
+<Percival, a Goldcoral Clerk> There are two sets of books. The Providence set is beautiful. The Roto set is accurate.
 
 <Lowri, a Medium> I tried to read Jack Anqoak's aura. There's nobody home. There's a note on the door saying he's at the bar.
 
@@ -1152,119 +1054,31 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Thackeray, a Philosopher of the Tankard> They say the soulless can't die. Four of the Six have no souls. I've done the sums and this means we're stuck with them.
 
-<Pansy, a Flower Seller> Flowers wilt when Jack Anqoak walks past my stall now. He still haggles, mind. Soul or no soul, he got two for one.
-
-<Digger, a Catacomb Rat> There's a room below the library where one hundred and thirty eight chairs are pulled out from the table. Last week there were a hundred and thirty seven.
-
-<Colm, a Hoegaarden Intern> They asked me to dust the lower stacks. I dusted. Next morning the dust was back in exactly the same place. Same fingerprints. Not mine.
-
-<Alma, a Nursery Maid> The little ones were singing "King of Nothing, King of Bone" at nap time. I never taught it to them. I asked who did. They all pointed at the same empty chair.
-
-<Merrow, a Desert Caravaner> At noon in the Great Southern Desert the sand hums. At night it hums back. My camel knows the tune and I don't care for that.
-
 <Joachim, a Candle Monk> There was a fire at Scoul once that could tell if you were lying. They let it go out. I'd wager it was somebody's wife who lit it and somebody's husband who didn't.
-
-<Elric, a Compass Maker> I saw the Corrupted Ancestry compass spin once. It pointed straight at the crowd in the Tankard and started shaking. There were forty people in there. I've stopped going.
-
-<Vane, an Antiquarian> A fellow offered me a Fortunate Scarab that shows the true future. I looked in and saw myself not buying it. So I didn't. Marvelous device.
-
-<Hespera, a Scarab Seller> I've one scarab that shows the future and one that shows the past, and I've mixed them up. Either I'm getting married or I already regretted it.
-
-<Tomas, a Hollow Urn Potter> A King asked me what the Hollow Urn was for. I said it's for keeping your soul in. He said "so I can't put punch in it." It was Pilsner. It had punch in it.
 
 <Aldhelm, a Tome-Hunter> They've found one Tome Monument of six. The other five are out there. I found a very promising rock but it turned out to be a very promising rock.
 
 <Ceridwen, a Bell Ringer> The three Bells of Imperion are called Was, Is and Will. I was there when they rang. I am there when they ring. I've a headache I haven't had yet.
 
-<Rowley, a Fenwick Path Guide> There's a coffin deep in Fenwick with the first brewer of Aleforge in it. They say it still smells of hops. They say it's empty on Brewmasters Day.
-
-<Ignatius De Montfort> I met the pale man again. Sunken eyes, spoke in parables. I asked if he had been to New Haven. He asked if I had ever left it.
-
-<Lind, a Crystal Polisher> All them amethysts in the beast skulls hum the same note. I'm a choir man. There's a harmony part missing. Somewhere there's one more.
-
-<Beck, a Shrine Digger> Got the boots from a shrine set. Just the boots. They won't let me walk east.
-
-<Oriel, an Armor Collector> Nobody's ever finished a full set of shrine armor. I've got three pieces and every night the helmet's turned to face the door.
-
 <Ulric, a Fayte Druid> We closed the Cloister for renovations. The chanting is the renovations.
-
-<Mossy, a Cloister Neighbor> The Druids are lighting green lamps up at the Cloister again. I went to complain about the chanting. They gave me a pamphlet. It was blank, and I agreed with it.
 
 <Yestin, an Aleforge Roofer> We used to send workers to fix the Cloister every year so the wizard wouldn't curse us. The Druids won't let us in now. So whose fault is my knee?
 
-<Edmond Blackmoor's Tailor> Blackmoor ordered a victory cape before he went down the hole. Paid half up front. I've still got the cape. It's a very good cape.
-
-<Pru Nettle, a Prophet's Cousin> The Old Prophet wrote down everything the Kings ever did and kept it upstairs in the Cloister. The last page is dated next Veilfrost.
-
 <Fentmaxxer's Landlord> Fentmaxxer told me he needed the observatory for astronomy. I asked about the altar down the well. He said it was a very old kind of astronomy.
 
-<Bea, a Killdeath Peak Shepherd> There's a warm patch of ground behind the observatory where the snow won't settle. The sheep sleep in a ring round it. Facing inward.
-
-<Nye, a Thatcher Loyalist> Somebody leaves an old key at Thomas Thatcher's grave every year. It fits the cage. We checked.
-
 <Wilda, a Schoolteacher> I asked the class what we learn from Mayor Thatcher's death. One boy said "make a list before you leave the dungeon." Full marks.
-
-<Harkin, a Vodkonia Ferryman> I don't take folk to Vodkonia. I took one, years back. He paid in Sackbeard's gold and didn't cast a reflection in the water.
-
-<Dov, a Whaler> There's a lantern on the Vodkonia shore, every night, same spot. Drake's signaling somebody. What bothers me is that somebody signals back.
-
-<Isla, a Beachcomber> I found a wanted poster of Gideon Drake with the word WANTED scratched out and MISSED written over it. Mayor or not, half this town would have him back.
-
-<Cuddy, a Veil Tariff Man> Drake's tariff on Veilwalker goods is still on the books. I taxed a lady twenty percent on a turnip. The turnip wilted at me. Then so did my hair.
-
-<Garrow, a Hell Field Survivor> Sackbeard's damned crew asked me one thing before they went back in the portal. "Who won the Trials?" I told them. They seemed relieved to be leaving.
-
-<Mortimer, a Portal Inspector> Portal's closed. I check it every Mooringday. It's closed. I put my ear to it and someone on the other side said "it's closed."
-
-<Pitt, a Sludge Hauler> They pay me to haul green sludge out of the old Cumstead fields. I spilled some on my mule. He's two mules now. They don't get along.
-
-<Fallon, a Factory Watchman's Daughter> Dad worked the gate at Orchenk. He's been retired forty years and he still won't go through a door without knocking on both sides.
-
-<Wrenna, a Cumstead Milker> They say the Johns are half Veilwalker. Rump touched a rose bush on the way to the outhouse and it bowed. Then it smelled his breath and died.
 
 <John Rump> The Cumstead is thriving. That's not dead wheat. That's a heritage variety. It's meant to be grey.
 
 <Aled, a Granary Clerk> Rump sold me a sack of flour from this year's harvest. I baked with it. The bread was sad. I don't mean it tasted bad. I mean it was sad.
 
-<Opal, a Tonic Runner> John Rump's bootleg tonic man retired and bought an island. That's how good a customer John Rump is.
-
-<Susan Plinket> I have written to Rollo's landlord, the mayor and the Cardinal. I ask only for a separate bedroom. And a pen that doesn't smell of beer.
-
 <Rollo> People say I move on quickly. I've been with Susan for ages. It's a court order, but still. Personal growth.
 
-<Hildy, a Court Stenographer> When the judge sentenced Susan Plinket to be Rollo's girlfriend, Rollo asked what HE did wrong. It's in the transcript.
-
-<Fergus, a Former MAMA Sympathizer> We still hold meetings. It's four of us and a kettle. Last week we voted on biscuits. The revolution's changed.
-
-<Ivor, a MAMA Pamphleteer> I hand out pamphlets against drinking outside the Tankard. Best place for it. I've not paid for a pint in a year, they feel that sorry for me.
-
-<Constable Orla Dunmore, an ASDU Officer> The Aleforge Special Drinkers Unit has one rule undercover: match the suspect pint for pint. We've solved nine cases. I'm told there were more.
-
 <Snibbs, a Hook Sub Engineer> Captain Crawdad says the Hook, Line and Sinker is unsinkable. It's a submarine, sir. Sinking's the job.
-
-<Captain Crawdad> I followed a suspect for three days before I realized it was a dolphin. In fairness, it was acting suspiciously.
-
-<Cardinal Addy> The rumors about my mother are true. She was a pirate, she was magnificent, and she could out-shout any bell in Providence. Where do you think I got the voice?
-
-<Jorah, a Bell Tower Boy> The Cardinal does the prayer call every three hours without fail. I've been up the spire. He practices the "O" for twenty minutes beforehand.
-
-<Hunk the Monk> Hunk protect Cardinal. Hunk tackle danger. Yesterday danger was a coat rack. It is defeated now.
-
-<Selwyn, a Coat Rack Merchant> Third coat rack this month for the Cardinal's tower. I'm not asking questions. I'm buying a second shop.
-
-<Hunk the Monk> Man ask Hunk riddle. Hunk hit man. Hunk win riddle.
-
-<Verity, a Tower Cleaner> Hunk the Monk stood in the rain guarding a door for two days. It wasn't the Cardinal's door. It was a cupboard. He got a medal.
-
-<Sergeant Hark> The Guard is aware of a password-protected bar in the sewers. The Guard has been trying the password "password" for a month. The Guard is losing morale.
-
-<Murk, a Hog's Hog Doorman> Sergeant Hark came down in a false mustache. I let him in. He had four and told us he loved us. He'll be back.
 
 <Timmy Twococks> Why'd I leave Westpint? Bear. No, wait, who's asking? Tax man? Then it was a widow. Two widows. One was a bear.
 
 <Vlad the Kisser> I did ten minutes at the Theocrat last night. Nobody laughed. One man wept. He said it was the best show he'd ever seen. So that's a mixed review.
-
-<Bettina, a Theocrat Waitress> Vlad's best joke is the one where he forgets the punchline and stares at the wall. We don't tell him it's not part of the act.
 
 <Vlad the Kisser> The Guard's been following me for weeks. Biggest audience I've ever had.
 
@@ -1272,21 +1086,7 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Alby Coyle, a Leather Buyer> Rachel Zlurs gave me forty percent off for making eye contact. I felt so bad I paid double. She apologized for that too.
 
-<Fin> I ran through the Cardinal's tower, the Block Market and a wedding in under four minutes. I'm the ring bearer now, I think. I've got a ring.
-
-<Clover, a Hot Chocolate Vendor> I left a cup out for that Dickstein boy. Turned around, cup's empty, and there's a note with the Sexton's ledger password. For a CUP of hot chocolate.
-
-<Dig Dug, Foreman at the Basin> We hit something down the mine last keg. Not gold. It rang like a bell. Then it rang again on its own. We dig on the other side now.
-
-<Tam, a Mine Guild Digger> Dig Dug's not been above ground since Goldsun. He says the sun's overrated and he's seen better light come off a rock.
-
-<Aberama Bong> Shot-Chess is a noble game. Lose a pawn, take a shot. Lose a queen, take five. The world champion hasn't seen a full endgame in his life.
-
-<Lionel, a Fianchetto Regular> Pilsner played Shot-Chess at the Fianchetto and sacrificed every piece in the first six moves. Worst game anyone's ever seen. Happiest man anyone's ever seen.
-
 <Pope> Doctor told me to cut down to six cigars. So now I smoke six with the left hand and six with the right.
-
-<Marco, a Buenacera Waiter> Pope still comes by the old restaurant on Vanity Street. Sits in the same booth. Tips in cash and advice. The advice is always "leave town."
 
 <Baba Paku> The unknown gods are unknown. That is the whole religion. Would you like to know more? You cannot. Also I have crossbows.
 
@@ -1294,37 +1094,17 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <George O'Queef> The painting is nearly finished. I have done the sky. It took four years. There is a cloud I am not happy with.
 
-<Imre, a Paint Supplier> George O'Queef buys more blue than the whole of Providence. Either it's a very big sky or he's drinking it. My money's on both.
-
 <Friar Leo> There is no button in the church's narrow hall. Kindly stop pressing the walls of the church's narrow hall.
-
-<Wagwan> Bonehardy push one likkle stone button inna di church an' now every tourist inna Owe Block a touch up di wall. Di poor friar cyaan get no peace.
 
 <Wagwan> Man ask me if di sushi fresh. Mi seh it fresher dan Jack Anqoak bars. Him send it back.
 
-<Keisha, a Stank Tank Hostess> Jack Anqoak still asks us to play the beat so he can do the freestyle again. It was one good line. It was years ago. Wagwan has hidden the drum.
-
-<Krag, a Crimson Cutter> We don't talk about the war with the Seaside Circus. We lost to a man on stilts. That's all I'll say.
-
-<Zara, of the Seaside Circus> Seamus, Jack and Jagerbauhm fought for the Cutters. We beat them with a trampoline. I have it framed.
-
-<Bobbin, an Owe Block Barber> Every one of the Six came through my chair when they were running with the gangs. Pilsner asked for "the works." He fell asleep. I gave him the works.
-
-<Hamish, a Chronicle Typesetter> The Owblock Chronicle ran a correction this morning. It said "all of it." No further details.
-
 <Gilda, a Hollow Ledger Friar> I write down every rumor told on the Day of Hollow Tongues. My hand cramped at "Guinnie" and there were still nine hundred people in line.
 
-<Lucian, a Confession Clerk> On Hollow Tongues a man stood before the Cardinal and confessed he'd never understood the religion. The Cardinal said "that's rather the point" and gave him a promotion.
-
 <Sexton Gobbler> I hear they've made a holiday of my downfall. I'm not bitter. I'd just like a percentage.
-
-<Brother Fenn, a Circ> We stir the tonic nine hours a day and chant while we do it. The chant's in the old tongue. Someone translated it last week. It's a recipe for soup.
 
 <Oda, an Apostle's Wife> My husband hasn't slept in three years. He's alphabetized the cutlery, the children and the rain.
 
 <Brother Lem, a Friar> I judged the market on Beastwatch and condemned a melon. In hindsight that was the tonic.
-
-<Prosper, a Red Tide Sailor> At the Festival of the Red Tide we pour tonic into the sea. The fish off the lake port haven't blinked since.
 
 <Tuppence, a Providas Pilgrim> Providas is a day of total silence in Providence. My mother-in-law visited. Greatest day of the year.
 
@@ -1332,467 +1112,131 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Faige the Witch> One lad drank my fake tonic at sixteen and became a Liquor King. That's the best review I've ever had and I can't put it on the label.
 
-<Prynne, a Bootleg Bottler> Faige's new batch turned a man's shadow the wrong way round. He says he prefers it. The shadow won't comment.
-
-<Arlo, a Lager Hauler> Jagerbauhm drank the whole Trials field under the table in the tiebreaker, stood up, thanked everyone, and walked into a wall. Long live the King.
-
-<Bryony, a Crown Polisher> Six Liquor Crowns come in for cleaning. Jagerbauhm's has a dent. Guinnie's had soup in it. Pilsner sent in a hat.
-
-<Hollis, an Aleforge Sewer Man> Jagerbauhm fell down my manhole and came up in Providence an hour later in a clean shirt. Nobody's explained the shirt.
-
 <Rosamund, a Ship Painter> Jagerbauhm's ship's called the Awky Throbber. I painted the name myself. I asked him to spell it. He said "with confidence."
 
 <Eamon, a Bilgrat> We follow Guinnie into anything. Mostly by accident. He turns around a lot.
 
-<Clancy the Worm's Biographer> I asked King Guinnie for one quote about his worm. He spoke for three hours. I've got two volumes and we've not left the first puddle.
-
 <Hale, a Former Soldier> I served with O'Guinness. When the captain said burn that village, he was the only one of us who moved, and he moved the other way. Rest of us have drunk about it ever since.
-
-<Verna, a Village Elder near Fenwick> Every year a barrel of good ale turns up in our square with no name on it. We know who sends it. We heard him fall over on his way out.
 
 <Osk, a Shanty Bouncer> Guinnie arrived in Shanty with no clothes and a bottle of whiskey. That was his job interview. He started that night.
 
 <Teagan, a Trials Steward> Guinnie was Liquor King for a whole year and nobody could get him sober enough to hear about it. We sent letters. He answered one. It said "who won?"
 
-<Jory, a Shanty Barstool Carver> Buke arm-wrestled a mast. Not on the mast. The mast itself. Ship had to be towed.
-
 <Eirwen, a Fishmonger's Wife> Buke says a bird the size of a barn carried him over the mountains by his britches. My husband says that's a lie. I say look at the britches.
 
 <Rab, a Quayside Doubter> Seventeen pints in a hundred and eighty seconds, they say Buke drank. I tried it. I've lost Tuesday. We don't even HAVE a Tuesday.
 
-<Nola, a Net Weaver> Buke wrote an ode to Mr. BBL's backside. My daughter learned it for the school recital. We did not know which ode it was.
-
 <Mr. BBL> I have balanced the budget, exposed a murderer and identified a toxic sludge. And yet the ode. Always the ode.
-
-<Coraline, a Castle Usher> We've had to widen the council chamber door. The official reason is "ventilation." Chancellor's very good about it.
 
 <Bran, a Coors Golden Farmhand> They say Pilsner was born from a field of spilled whiskey. I spilled whiskey in my field. All I got was drunk sheep.
 
-<Wexley, a Tavern Physician> I examined Pilsner after his latest death. No pulse, no breath, no change in behavior. I billed him anyway and he paid.
-
-<Dinah, a Jail Cook> Pilsner was sentenced to lifetime sobriety for the matter of Pegbutt. He served eleven minutes. The judge was thirsty.
-
-<Pegbutt Jr.'s Groom> Pegbutt Jr. won't let Pilsner near the stable. Doesn't kick. Doesn't bite. Just looks at him. Pilsner cries every time.
-
 <Barnett, a Court Artist> I drew the Pegbutt trial. Bonehardy was struck mute in the middle of it and it was still his best legal work.
-
-<Judge Buke's Bailiff> His Honor took the bench with a fishing rod. Said it helped him think. Court recessed twice for trout.
-
-<Loretta, a Mule Doctor> I treated a cow outside Aleforge that was in two places at once. The farmer calls it the Glitchy Ass Cow. I sent two bills.
-
-<Cumsock's Bodyguard> After the kidnapping they gave Cumsock a security detail. It's me. I'm the detail. He's faster than me and he knows it.
-
-<A Kidnapper, Retired> We held Cumsock for nine days. By the third he was running the place. We were glad when Pilsner paid.
 
 <Seamus Bonehardy's Secretary> The mayor's schedule for today: nothing. For tomorrow: a review of today.
 
 <Horace, a Town Hall Heckler> I went to heckle the mayor at town hall. He wasn't there. I heckled the empty chair. The chair's polling well.
 
-<Winslow, a Petitioner> I've waited eight months for Mayor Bonehardy to sign one paper. I found him at the Tankard. He signed it. It's a beer mat. The clerk accepted it.
-
 <Agatha, a Loan Shark> I'm a loan shark and even I looked at Aleforge's debt and said "oh, sweetheart."
 
 <Kimiko, a Roto Ledger Clerk> A buyer tried to pay me in Aleforge Bonds this morning. I laughed. He laughed. Then he started crying. I gave him tea.
 
-<Emeric, a Roto Fee Collector> Flat fee, once a year, no exceptions. Xi's rule. A man offered me his brother instead. I looked it up. There's a form for that.
-
-<Lihua, a Roto Tea Seller> The Roto sea-chain groaned last night. The big one that holds us to the bottom. Old folk say it only does that when something down there leans on it.
-
-<Bao, a Roto Stilt Mender> Every year I replace the lowest stilts and every year there's fresh claw marks on them. Small ones. Getting higher.
-
-<Osamu, a Yucky Yen Deckhand> The Yucky Yen drifted into Providence waters on a prayer day. Two sumo men mid-bout. The Cardinal watched the whole thing before he objected.
-
 <Benny Blogun> I run a clean establishment. Bets honored, drinks poured, wrestlers oiled. What the submarine's for is my own affair.
-
-<Fitch, a Smuggler of Soberries> Soberries. One bite and you're stone sober. Most feared thing I've ever sold in Aleforge. A man fainted when I opened the bag.
-
-<Delphine, a Roto Fence> Pilsner ate one of Mao's Soberries by mistake. He was sober for a full hour. He said he'd seen things clearly and he never wants to do it again.
-
-<Ragna, a Gae Strait Pilot> Providence still has ships strung across the Gae Strait looking for Mao Zedingdong. He went past them twice. He waved.
 
 <Corporal Finch, a Providence Guard> We had Mao cornered. All six Liquor Kings were helping us. That's how he got away.
 
-<Jules, an Inland Peddler> A quiet man bought every crate I had and paid without haggling. Said if anyone asks, he was never here. He left a card. It said MAO.
-
 <Ooolo, a Bellows Trader> Oooo. Ooo-ooo. Oooooo. (He wants to know if you'd like to try the IPA.)
-
-<Kenna, a Roto Linguist> There are sixty words for "bitter" in Blowish and one for "sorry." The one for sorry is also a brand of IPA.
 
 <Bramwell, a Brave Taster> I tried a genuine Bellows IPA. I've since apologized to every drink I ever called bad.
 
-<Sten, a Coast Watcher> A Bellows glider landed in my field. Pilot got out, pale as milk, looked at my hops, wept, and took off again.
-
-<Una, a Bitterman's Widow> My husband was a Bitterman of the Bellows. He died doing what he loved, which was drinking something that killed him.
-
 <Old Salty> I tried one o' them Bellows IPAs so ye don't have to. I've been keelhauled twice and I'd go a third afore I'd finish the fuckin' pint.
-
-<Captain Odalys of the Albatross> The Bellows Nation is our most reliable trading partner. They pay on time. They pay in IPA. We're looking for better partners.
-
-<Lysander, a Cloudrunner Pilot> There are two Cloudrunners left and nobody alive can build a third. Somebody's been leaving fresh wood shavings under the Mercury's hull at night.
-
-<Rafe, a Wolendi Delivery Boy> I dropped a pouch of West Wind in the Bazzar. It took the hat off every man there and the wig off one who'd been lying to us for years.
-
-<Gale Derecho> A centaur came by the East farm at dawn. Said a great wind is coming. I said I sell wind. He said not like this.
 
 <Guster Derecho> My brother says Jopsi stole his left boot. Every single time he loses something, it's Jopsi. I've seen Gale lose a boot he was wearing.
 
-<Jopsi's Landlord> There's no such thing as Jopsi. Also he's three months behind on rent.
-
-<Nellie, a Breeze Buyer> Bought a small pouch of breeze from Wolendi for my hearth. It whistles at my husband when he comes home late. Best coin I ever spent.
-
 <Exavian Boniford> Your fortune, friend: you will come into money, or water, or trouble. Thirty percent chance. No refunds.
-
-<Hesper, an Apothecary> A lad came in with the frog trouble. Said he wanted to keep it. They've bonded. I've no treatment for that.
 
 <George Big Bush> People ask how to find the Thorny Thicket. You get lost in the Brush, you give up hope, and then there's a barstool.
 
-<Cheddar, a Thorny Thicket Bartender> There are two Buck Settses working here. Nobody'll say which one we hired.
-
-<Buck Setts, a Thorny Thicket Bartender> I'm the original Buck Setts. The other fellow pours better, tips better and gets on with my wife. But I'm the original.
-
-<Beer Getta, a Thorny Thicket Bartender> A bear came in last Brewsday. Sat down. I poured him one. He paid. That's more than I can say for the Six.
-
-<Fargo Willslick, a Thorny Thicket Bartender> The trees round the Thicket move at night. Not far. Just enough that you need another drink before you try the path again. George says it's good for business.
-
 <Farmer in the Brush, Disgruntled> I moved to the deepest part of the Brandywine Brush for peace and quiet. Then came the bar. Then came the shrine. Then came GUINNIE.
-
-<Ines, an Herbalist of the Brush> A Walker stood at the edge of my clearing all night. In the morning my fence was mended and my axe was gone. I've decided to call that a fair trade.
-
-<Bracken, a Fenwick Guide> Never thank a Veilwalker twice. The first is manners. The second is a contract.
 
 <Leif, a Fenwick Chronicler> The Veilwalkers are getting ready to move on from Fenwick. It'll take them about three hundred years. They've started packing. It's one basket.
 
-<Oswyth, a Promise Breaker> I swore to plant a flower for every fish and I missed one. ONE. Now there's a daisy growing out of my boot and it turns to watch me.
-
-<Pell, an Earthen Veil Celebrant> A man went fishing on the Night of the Earthen Veil. We told him it was bad luck. He caught something. It let him go.
-
 <Senna, a Sapwell Barmaid> Ground-folk come up Yovern's Aelder and wipe their feet at the door. It's not the feet that worry us, love. It's what's under them.
-
-<Twigsy, a Hollowborn Exile> The Aelder creaks at night like it's talking. Elders say it's calling for the other trees. I heard something answer last keg. They told me I didn't.
-
-<Arbor, a Hollowborn Elder> A child dropped her doll from the high branch. We don't go down for it. In the morning it was back on her pillow. There was soil on it.
-
-<Hazelnut Joe, a treeTopper> We've got squirrels the size of goats and goats the size of squirrels. There was a mix-up. We've decided to stand by it.
-
-<Brokk, a Bjor Hjarta Catacomb Warden> The Whispering Deep is dead. I say it to the dark every night before bed. Last night the dark said "good."
 
 <Constable Jökulsson> A man came to my gate smelling of cider. CIDER. I have not known peace since.
 
 <Aldrik Stoutbeard, a Bjor Hjarta Brewer> We dug too deep once and woke a horror. So now we dig up. We're nearly out of mountain. Nobody's raised it at the meetings.
 
-<Guisepee, Vintner of the Taverna> Six men took my wine to Providence and I got a letter back saying most of it "evaporated." It was a very friendly letter. It was stained with wine.
-
 <Sully, a Poopwata Basin Barkeep> You can breathe underwater at Poopwata Basin. Lovely, until someone below you has the beans.
-
-<Hogwilly's Nephew> The Six built Hogwilly's before they were anybody. There's a stool still nailed to the ceiling. They've each told me a different reason and I believe all of them.
-
-<Reverend Ambrose Ravenscroft> I have preached moderation in Aleforge for years. My congregation listens closely, nods, and asks when the bar opens.
-
-<Gregor Ashford> I know a song about how the world ends. It's a drinking song. You'll all know the chorus when it comes.
-
-<Moira, a Gilded Tankard Barmaid> Gregor Ashford got too drunk to play again, so he told us about the Lagendale harvest festival instead. He said the pies were lovely. That was four thousand years ago.
 
 <The Beggar> Folk drop a coin in my cup and ask what I know. I know what a coin's worth. Drop another.
 
-<Ludo, a Beast Skull Pilgrim> Somebody's been leaving fresh flowers on the altar in the great toothed skull. That altar's made of people. Who brings flowers to that? Good flowers, too.
-
-<Neave, a Ravine Diver> There's an air pocket in the ribcage down the ravine, and a table in it, set for two. The food's warm.
-
-<Thistle, a Deer Hunter> The great deer skull in the forest had moss over one eye. This season it's over the other one.
-
-<Garth, a Shell Tavern Carpenter> I was up in the rafters of the Shell Tavern fixing a beam. It isn't a beam. It moved. I've said nothing till now. Good pay up there.
-
-<Mim, a Shell Tavern Harpist> When every crew sings together at Hoppy Holidays the whole shell hums along. We've always said it's the acoustics. We've agreed to keep saying that.
-
-<Sedge, a Ropewalker> Nobody's explained who fed the harbor gulls gold doubloons, but there's a line of men behind every gull in Aleforge right now, and none of them are proud.
-
-<Ivar, a Dead Man Hallows Wrecker> I pull good timber off the wrecks at Dead Man Hallows. Last keg I found a ship with a fire still lit in the galley. I left the timber.
-
-<Odo, a Blodello Bridge Toll-Keeper> Three folk crossed Blodello Bridge last night and I took four tolls.
-
-<Marlo, a Fog Bell Ringer> Ship came out the fog on the Bottomless Bay, no crew, sails full, no wind. Name on the stern was freshly painted. It was next year's date.
-
-<Ebba, a Bone Pond Angler> Boner sat beside me at the pond all day and never said a word. When I left he pointed at the water and shook his head. I've switched ponds.
-
-<Cobb, a Trapper> The Vanishing House was in my clearing this morning. Nice curtains. I knocked. Somebody inside said "not yet, Cobb." I never gave my name.
-
-<Marnie Vale, a Dread Marrows Survivor> I went into the Dread Marrows with a map, a lantern and my brother. I came out with a different map.
-
-<Wilkin, a Miller of West Pint> You lot say West Pint's unmapped. We've got maps. We've got YOU on them. You're labelled "loud."
-
 <Ida, a Villager from Name> A stranger asked the name of our town. I said Name. He said yes, the name. We did that till sundown. He lives here now.
-
-<Rum Anqoak's Barmaid> Rum keeps a second glass on the bar every night. Says it's for nobody. Turned it upside down when he heard Jack lost his soul. Then he turned it back up.
-
-<The Commodore's Valet> The Commodore has found out his scarf's being worn by a Liquor King. He laughed for the first time in years. Then he ordered forty ships.
-
-<Gilligan's New Navigator> Expedition thirteen's looking for Seamus Bonehardy. The boss is leading it himself. He rides side-saddle now, on account of the chest.
-
-<Pilar, an Alamo Cook> Whorehey keeps one bottle no one's allowed to touch. It's for the day his country's allowed to drink again. He dusts it every morning.
-
-<Ximena, a Southern Exile> Back home Guapo Testies made drinking a crime. So we drank standing up, in the dark, in silence. I came to Shanty and cried at the noise.
-
-<Fitzroy, an Alamo Regular> Leave your grudge at the door of the Alamo, that's the rule. There's a shelf for them. Mine was gone when I came out. Someone's walking around with my grudge.
-
-<Mr. Rodger Light> They ask me what the eighth sin is. I say buy a drink and find out. Most men find out around the sixth drink.
-
-<Ferris, a Lamplighter> Sir Robert CockPower wound the clock tower twice last night. We all had the same hour two times. I got a second supper out of it.
 
 <Sir Robert CockPower> The clock is correct. It is the town that is fast.
 
 <Penrose, a Calendar Printer> Nine days in a keg, thirteen kegs in a season, and nine left over at the end that nobody can account for. That's not a calendar. That's a hangover.
 
-<Wynn Tallow, a Night Baker> It's a hundred and seventeen nights of dark in Veilfrost. Round about the eightieth, my shadow started coming in to work without me.
-
-<Lil, a Snow Shoveler> There are footprints on my roof every Veilfrost morning. They start in the middle. They end in the middle. I've stopped shoveling the roof.
-
 <Gaspard, a Bazzar Trader> A ghoul haggled me down to half on a lamp. I said over my dead body. He said "I can wait."
-
-<Corky, a Bazzar Fishmonger's Boy> A gnome at the Bazzar traded me a whistle only dogs, drunks and Veilwalkers can hear. I blew it once outside the Tankard. All six Kings looked up.
-
-<Trudy, a Bazzar Bead Seller> A lady paid me in teeth. I said we don't take teeth. She said "you did last time." I checked the box. We did last time.
-
-<Millicent, a Brewers Guild Clerk> Someone's paid their guild dues in Middle Kings coin. Mint condition. Signed for it as "Percy Tapper." Percy Tapper blew up three hundred years ago.
-
-<Roderick Pint, a Peace Broker> The farmers and brewers are at it again over the barley price. Hennessany settled it with a treaty. I'm trying it with a raffle.
 
 <Old Salty> Them young captains got a crew o' three, a flag they drew themselves, and a theme song. A theme song! We had scurvy and we were fuckin' grateful!
 
 <Gulliver, a Lost Sailor> I followed the lighthouse to shore, had my free drink at the Boner Bar, and that was fourteen years ago. My ship's probably fine.
 
-<Netta, a Laundry Thief> I steal from the Six's washing line sometimes. Got a scarf, a crown and a map to somewhere. Put the map back. It was whispering.
-
-<Emlyn, a Lost and Found Clerk> Items handed in this keg: one boot, one crown, one soul in a jar. If the soul's yours, please describe it.
-
 <Odd Tom, a Rumor Seller> Rumors are coming quicker these days, have you noticed? Used to hear one or two a day. Now there's one every time I sit down. Somebody's been talking.
 
 <Pilsner's First Mate> Captain keeps an emergency flask where no customs man will ever look. It cracked during the Battle of Aleforge. He hasn't sat down right since.
 
-<Odell, a Stargazer> There's a star over Aleforge that doesn't twinkle. It blinks. In a pattern. The Six won't look at it and won't say why.
-
-<Dimitri's Gravekeeper> I leave a toy ship by the boy's stone every season. Every season it's been moved a little closer to the sky side. I don't know what I mean by that. You'd have to see it.
-
-<Harmon, a Locksmith> Buke brought me a flat little card and asked could I cut a copy. It's no key I ever saw. It says ENGINEERING on it. I told him we don't have one of those.
-
 <Josie, a Tankard Regular> Get Buke drunk enough and he'll tell you about a ship with no water under it. Get him drunker and he'll stop telling you.
-
-<Percy Vane, a Relic Appraiser> A man brought me a sword handle with no sword. I pressed the button. I no longer have a shop.
-
-<Tillie, a Hatmaker> Maximilian bought a hat from me once. Lovely manners. Asked how long felt keeps. I said ten years. He said "and in the cold?"
-
-<Bucket> Bucket slept for four hundred years once! Then Bucket woke up and it was only lunchtime! Bucket wants his four hundred years back!
-
-<Seward, an Ice Cutter> Max Aldridge bought more ice off my grandfather than any fishmonger on the coast. Never bought a single fish.
-
-<Nora Finch, an Orphanage Matron> When the Kings wiped out the MAA one child was left behind a rock. We'd a bed ready for him. He never came. I kept it made up for years. Some nights I wonder.
-
-<Corvus, a Metal Dealer> Something fell out the sky into the Cumstead wheat years back. Smooth as glass, not a rivet on it. Rump sold it to Roto as "modern art."
-
-<Lettice, a Potato Farmer> Jagerbauhm says one day folk will make vodka from potatoes up among the stars. I said what's wrong with making it down here. He started crying.
-
-<Dulamon's Apprentice, Allegedly> The guardian under the library asks you a riddle. If you're right it lets you pass. If you're wrong it lets you pass too, but differently.
-
-<Garrity, a Rope Seller> I sold the Six a hundred fathoms of rope before they went under the library. They came back with none of it. Said it was still going down when they let go.
-
-<Philomena, a Card Cataloguer> There's a card in the Hoegaarden catalogue for a book called "You." It's checked out.
 
 <Ewan, a Night Librarian> Guinnie jumped into a bottomless pit under the library to see how deep it was. He's the only man I know who can say "I'd do it again" and has.
 
-<Tobit, a Hoegaarden Guide> A single loose rock killed King Guinnie down in the catacombs. The rock's on display now. We dust it. He visits it. They don't speak.
-
 <Josephus, a Librarian> There was no such kingdom as Lagendale. Kindly return the book in which you read about it. Kindly return all of them.
 
-<Imelda Crane, a Bookbinder> Josephus sent me forty books to rebind and every one was empty. When I said so he looked relieved.
-
-<Hugh, a Missing Scholar's Brother> They say the missing scholars of Hoegaarden were all "accounted for." I asked where mine was. They showed me a ledger with his name in it. It was his handwriting. It was wet.
-
 <Clementine, a Wine Merchant> There's a wine cellar in the Hoegaarden basement. Jack Anqoak found it on the way to certain doom and was forty minutes late to certain doom.
-
-<Styx Pete, a Ferryman> Never ferried anyone across the Styx and I'd like that on record. It's just a nickname. I'm bad with boats.
-
-<Alder, a Fenwick Elder's Neighbor> Ask a Veilwalker about the Vow of Mate and the whole forest goes quiet. Only one was ever broken. They still don't say his name. They'll say hers.
-
-<Greta Moss, a Midwife of West Pint> If a baby's born and the grass comes up through the floor, you don't write that down. You just water it.
-
-<Isembard, a Lagendale Hobbyist> Lagendale had a hundred and thirty eight councilmen and never once agreed where to put the well. That's what I find so relatable about them.
-
-<Romilly, a Descendant of Someone> My family tree goes back four thousand years and then there's a branch burned off. Gran says leave it. Gran's a hundred and sixty. Gran says a lot of things.
-
-<Culver, a Stonecutter> Eight hundred men built that labyrinth and not one came home. My trade still leaves a tool out at night, just in case one of them wants to finish up.
-
-<Mavis, a Sleepless Weaver> Since the Six killed that Rotted King I've been dreaming about a man at a window. He's not angry. He's just asking everyone where the farmer went.
-
-<Bertrand, a Marriage Broker> A Veilwalker fellow at the edge of the wood asked if marriages hold. I said mostly. The tree behind him went black. I've changed my answer to yes.
-
-<Silvia, a Worried Herbalist> There's rot on the north side of the Brush. Trees going soft from inside, like old fruit. The Walkers have put a ring of stones round it and they won't turn their backs.
-
-<The Miller's Youngest> A see-through lady gave me an acorn and said "not him." I said who. She said "when he asks." I've still got the acorn. Nobody's asked yet.
 
 <Cheeks, formerly of Aleforge> As far as John Rump knows I'm dead. I'd like to keep it that way. If you see him, tell him the funeral was lovely.
 
 <Hobart, a Goldcoral Deckhand> We smuggled a dead man to Providence once. He got seasick. Best-mannered corpse I ever carried.
 
-<Mags Pellow, an Undertaker> I buried an empty box on Buke's orders and was told not to ask. It was Rump who sent flowers. Card said "finally."
-
 <Gideon Drake's Old Cook> He used to wake screaming about a ship. I'd bring him warm milk. He'd say "are they here yet?" I thought he meant the guests.
-
-<Elspet, a Castle Maid> There's a chalice of Drake's we can't get clean. I scrub it Mooringday, it's red again by Tidecall.
-
-<Jonty, a Signal Boy> The Dread Harrow came through a hole in the sky over my nan's house. She made it move. I'm not joking. She went out with the broom.
-
-<Nan Jonty> I told that ghost ship the same thing I tell the milk cart. Not in front of the gate.
-
-<Oswald, a Battle Veteran> A dead pirate had me pinned in the Battle of Aleforge. He leaned in close and asked was the Tankard still open. I said yes. He let me up.
-
-<Rosalie, a Bandage Roller> The Bloodsworn couldn't be killed, so the militia tried buying them a round. That's not in the official history but it did hold the west gate for an hour.
 
 <Tavish, a Firework Maker> Jagerbauhm bought one firecracker off me, strapped on a pair of wings and flew at a ghost ship. He still owes me for the firecracker.
 
 <Winnifred, an Iron Golem Polisher> Jagerbauhm had fifty iron golems on him the whole battle and mentioned it at the end. FIFTY. Said nobody asked.
 
-<Gable, a Slate Roofer> There's a scorch mark in the sky over the harbor, just where the portal was. You can only see it if you're lying on your back drunk. So everyone's seen it.
-
 <Archie Moss, a Mine Guild Clerk> The Mine Guild ended unemployment in Aleforge in one afternoon. The men have asked me to find out who's responsible and whether it can be undone.
-
-<Gunnhild, a Guild Smith> Craftsmen's Guild meets every Brewsday. We've made nine hundred barrels and one very good chair. We take turns in the chair.
-
-<Dorrit, a Barrel Inspector> We used to import our barrels from Roto. Now we make our own. They leak, but they leak LOCALLY.
 
 <Ephraim, a New Farmer> The council gave me a grant to start a wheat farm. I'm a sailor. I've planted it in rows by star chart. It's coming up in the shape of a boat.
 
-<Hyacinth, a Museum Volunteer> King Buke promised an Aleforge Memorial Museum with a room for Thomas Thatcher. So far it's a shed with a very sad mug in it. I cry every shift.
-
-<Alton, a Campaign Volunteer> I still have four hundred "Pilsner for Mayor" banners. He misspelled mayor. And Pilsner. We'd have followed him into the sea.
-
 <Pia, a Voter> At the mayoral debate they asked Pilsner how he'd pay the debt. He said "I have drunk two cups of whiskey, a beer and a bottle of wine." It got the biggest cheer of the night.
-
-<Hewitt, an Election Counter> Bonehardy won the mayor's race fair and square. I counted every vote. I also counted eleven for the goat and three for "Beef."
-
-<Lisbet, a Speechwriter> I wrote Anqoak a speech about ending corruption. He asked could I take out the word "corruption" and put in "opportunity." It read the same all the way through.
 
 <Franklin, a Gala Planner> Anqoak promised a Grog Guzzle Gala every other week, quarter off all ale. I ordered the bunting. He lost. I've had to get very creative with bunting.
 
 <Morag, a Cider Seller> Jagerbauhm wanted a school where the classroom's a bar. My son's applied. He's nine. He's already on the waiting list for detention.
 
-<"V", a Mysterious Speechwriter> I put one humble note in Jagerbauhm's suit pocket before the election. He read it out word for word, including "pause for applause."
-
 <Garrick Tole, a Night Janitor> Jagerbauhm rehearsed his victory speech in the castle lavatory for an hour. I was in the next stall. I was moved. I clapped. He screamed.
 
 <Cumsock's Vet> That goat ate half the council's votes and the treasury went into surplus. I'm no economist, but I'd keep feeding him.
 
-<Alderman Pewk> There's a motion to make Cumsock treasurer. It has more support than I'm comfortable with and less than Rump should be.
-
-<Sewer Annie> Pilsner found that goat in my sewer. I'd raised him from a kid. He knows my voice. I go to every parade and stand at the back.
-
-<Cumsock's Tailor> One waistcoat, extra small, gold thread. I asked for whom. The King said "a dear friend." I've measured him now. He ate the tape.
-
 <Ruddock, a Zookeeper> I was promised a zoo. Pilsner said, "a zoo for one goat, where the goat is free to leave." That's a field, sire.
-
-<Perdita, a Mourner> On the day of John Cum's funeral the wind stopped, the bread wouldn't rise, and all six Kings turned up on time. That last one's how I knew it was serious.
-
-<Ozias, a Wall Scrubber> I was hired to scrub "burn it down" off John Cum's walls. Four hundred and six times he wrote it. The last one says "please."
-
-<Delaney's Cousin> Delaney Cum used to hum to the wheat. After she passed, folk said you could still hear it humming back. It stopped the day John did.
 
 <Hedley, a Pig Farmer> John Cum kissed one of my pigs near the end. Said she had kind eyes. I hadn't noticed before. She does.
 
-<Tamar, a Vault Guard> The Aleforge treasury has nine locks. The gold's been gone for ages, but the locks are lovely.
-
-<Quillan, a Letter Forger> Susan Plinket's forged letters from Rump were so good that Rump paid a bill based on one.
-
 <Oralie, a Former MAMA Treasurer> We'd no idea our founder was Susan Plinket. She gave us so much advice about the Kings we thought she was just being thorough.
-
-<Basil, Rollo's Neighbor> Through the wall I hear Susan Plinket reading aloud every night. Policy papers. Rollo weeps. I've started taking notes, it's quite good.
-
-<Rollo> Susan made me read the Free Trade Agreement as foreplay. It's thirty pages. There was no play.
-
-<Inga, a Pawnshop Girl> Rollo pawns a love token most Hangovers. I've got a whole shelf. Two from Buke, one from Wepple, and a boot no one will claim.
-
-<Orpha, a Bootmaker> Guinnie came in for one boot. I asked about the other. He said "it knows what it did."
-
-<Dewi, a Shepherd> Guinnie rode a borrowed horse into a horde of dead men during the battle. Horse came back a hero. Guinnie came back on a different horse.
-
-<Lowenna, a Portrait Sitter> King Guinnie never forgets a face. Names, dates, trousers, yes. Faces, never. He knew my mother from a tavern in Goldsun of '52 and she went very pink.
-
-<Tremaine, a Fencing Master> Asked Guinnie who taught him the sword. He got quiet and said "a man who should've put his down." Then he bought the whole room a drink.
-
-<Corporal Hask, a Deserter> There's a noose in an army storehouse with O'Guinness written on the tag. I know because mine was next to it.
-
-<Marl, a Ditch Sleeper> Guinnie wakes up in my ditch some mornings. Very polite about it. Always asks if it's taken.
-
-<Annis, a Beekeeper> Buke fell in my hives, got stung ninety times and said "honest work." Then he asked if bees make beer. I've had an idea ever since.
-
-<Sigurd, a Kite Maker> Buke won't go near a kite. Won't say why. If a gull goes over he checks his britches.
-
-<Merrion, a Basket Weaver> Someone left a baby in one of my baskets once with a whiskey bottle for a rattle. I gave it straight back to Buke. He'd only put it down for a minute. It was the bottle he wanted.
-
-<Father Ambler, a Barrel Priest> Folk come to pray at the whiskey barrel Buke was found in. It's just a barrel. It's always full, mind. Nobody fills it.
-
-<Nessie Tarn, a Love Letter Writer> Buke says he once loved a woman the ocean was jealous of. I laughed, and a wave came in the window. We're half a mile inland.
-
-<Jolyon, a Regatta Judge> Buke swam to Aleforge and beat two ships in. He wasn't racing them. He didn't know they were there. He held the door for the passengers.
-
-<Hestia, a Fish Counter> There's a pond Buke won't fish. He says there's one in there he promised.
 
 <Petronel, a Notary> King Buke has no middle name and no surname. The tax form has three boxes. He draws a fish in the other two. It's legally binding now.
 
-<Aubrey, a Card Dealer> Anqoak cheats at cards. We all know it. He knows we know it. And somehow I still owe him a boat.
-
-<Leocadia, a Puzzle Maker> I made a box no man could open. Jack Anqoak opened it, took what was inside, put in a business card and closed it again.
-
 <Fenwick Joe, an Unlucky Merchant> Jack Anqoak admired my scarf. I ran. I've still got the scarf. First man in the Isles who can say so.
-
-<Sable Quint, a Ship's Tailor> The Foamrot Scallywags are on their fourth crew this year. The benefits are poor. The benefits are "the sea."
-
-<Jericho, a Mirror Seller> Anqoak bought six mirrors off me after that library business and returned them all. Said they were faulty. Said there was nobody in them.
-
-<Willow, a Cat Owner> My cat used to hiss at Jack Anqoak. Now it just sits and stares at the space a foot to the left of him.
-
-<A Grog Galley Regular> You need an invitation to get into the Grog Galley. The invitation's written on the inside of the door.
-
-<Mordaunt, a Gaymen Isles Accountant> Another chest from Mr. Anqoak today. We log it as "seashells." We've logged forty tons of seashells.
-
-<Junior Accountant, Gaymen Isles> There's nothing on this island but accountants, doubloons and a very good brunch.
-
-<Yorrick Bell, a Dice Carver> Seamus Bonehardy shook my hand and I counted my fingers. All there. My rings, though. I had rings.
 
 <Bristow, a Cave Guide> The thing about Bonehardy's old cave is there's a crack in the floor in the shape of a chest lid and nobody will tell me the story without crossing their legs.
 
-<Elfrida, a Castaway> I grew up on the same marooning island as Bonehardy's folks. Two mutineers from two different ships, and they still couldn't agree who was captain. Lovely couple.
-
 <Lorcan Fay, a Map Broker> Seamus walked out of that labyrinth because he memorized it. Then he got lost on the way from the Tankard to town hall. For a year.
 
-<Cosima, a Knitter> I knitted the mayor a scarf that says "Town Hall is that way" with an arrow. He wears it backwards.
-
-<Edgar Blunt, an Inkeep's Accountant> The mayor's bar tab is now listed under "infrastructure."
-
-<Biddy, a Tavern Cat Feeder> Bonehardy does talk to the townsfolk, I'll have you know. He told me all his plans for Aleforge last Lagerhorn. It was two hours. It was mostly about a sandwich.
-
 <Magda, a Bone Setter> Pilsner's been dead in my surgery so often he's got a peg for his coat.
-
-<Prentice, a Life Insurance Man> I sold Jameson Pilsner a policy. It's paid out seven times. I'm in a new line of work now.
 
 <Pastor Dregs> Pilsner says to die of drink is to be assumed into heaven. He's been turned away at the door four times for being too loud.
 
 <Amity Ale, a Distant Cousin> The Coors Golden Isles export nothing. Not because we can't. Every season we load the ship, and every season we drink it before the anchor's up.
-
-<Ignace, a Funeral Piper> I've a standing booking for Pilsner's funeral. Every Hangover. He tips well and requests the same song.
-
-<Eudora, a Diviner> I read Pilsner's tea leaves. It was whiskey. There was still a future in it, but it was slurring.
-
-<Captain Pilsner's Parrot Dealer> Sold Pilsner a bird that repeats whatever it hears. All it says now is "where am I" and "another."
-
-<Hob Tanner, a Bootleg Hatter> The Six wore their crowns to govern because Drake asked them to look like kings. Pilsner wore his upside down so he could drink out of it.
-
-<Neville, a Scroll Copyist> John Rump's economic scroll was forty feet long. The Six read it by laying it out in the hall and walking along it. Pilsner fell asleep at "tariffs." That's nine feet in.
-
-<Clorinda, a Royal Gossip> The council voted on building a monument to themselves in the third session. It passed six to nothing. The motion about the famine was tabled for lunch.
-
-<Rolf Ember, a Bell Founder> They asked me to cast a bell for Ale Day. I asked what note. They said "last orders."
-
-<Tibby, a Broom Maker> I sell brooms outside the castle. Best customers in town. Six Kings, one goat, and that chancellor clearing a table every time he turns round.
-
-<Isolde Marr, a Chair Upholsterer> The chancellor's chair is my masterpiece. Double-width, reinforced oak. I signed it underneath. Nobody will ever see that signature. It's in the dark. It's at peace.
 
 <Mr. BBL> I served an unremarkable mayor, a murdered mayor, a murderous mayor and now an absent one. I would like to put in for a holiday.
 
@@ -1800,51 +1244,9 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Hepzibah Stroud, a Voter's Widow> My husband voted for Bronco Chestnut. That's how I knew he was going senile.
 
-<Prudhomme, a Census Taker> I counted the folk of Aleforge. Four thousand and twelve, or two thousand and six if I'd sobered up first.
-
 <Bessamy, a Schoolgirl> We did a play about the Six for school. I was Guinnie. I had to fall off the stage. I wasn't told when. I had to feel it.
 
 <Corin, a Schoolboy> Miss asked who wants to be King when they grow up. We all put our hands up. She poured us each a milk and timed it.
-
-<Alys, a Lullaby Collector> There are three lullabies in Aleforge. One's about beer, one's about a drowned man, and one nobody taught us.
-
-<Dunkirk, a Pigeon Man> My pigeons won't fly over Hoegaarden. They go all the way round. Adds an hour. I've stopped arguing with them.
-
-<Ferdy, a Truffle Hunter> My pig dug up a stone hand in the Hoegaarden Plains. Pointing west. We covered it again. Next day it was pointing at the house.
-
-<Sunniva, a Goat Milker> There's an old road across West Pint, dead straight, goes on for days. No one built it that we know of. It's still swept.
-
-<Bardolph, a Frontier Scout> I crossed the Breakbacks and walked ten days into West Pint. I met one man. He asked if the council was still in session.
-
-<Gwyneira, a Goatherd of the Breakbacks> Way up the pass there's a door in the mountainside with a bell pull. I don't pull it. I've seen the rope moving on its own.
-
-<Joceline, a Foreverglades Wanderer> They say the Foreverglades is one forest, but it's one in the summer and another in the winter, and you mustn't be in it when it changes over.
-
-<Hamnet, a Vodkonian Refugee's Descendant> My people came from Vodkonia the year it blew up. We've still got the front door key. Gran takes it out and just holds it.
-
-<Skipper Lund> Birds won't land on Vodkonia. They'll circle it, they'll shout at it, but they won't land. And that's where they sent Drake. On purpose.
-
-<Mirabel, a Scarecrow Painter> I painted Gideon Drake's face on a scarecrow for a laugh. Not one crow since. Best harvest in years. Miss that man.
-
-<Quarrie, a Smuggler's Widow> They pulled Mao's courier out of Providence bay with his pockets full of stones. He was a strong swimmer and a careful man. He didn't own any stones.
-
-<Dorian, a Blockade Lieutenant> We've blockaded the whole Gae Strait. Nothing gets to Roto. Except the fishing boats. And the ferry. And the men with the big crates who said they were a ferry.
-
-<Suki, a Roto Umbrella Seller> Mao Zedingdong bought an umbrella from me and paid exact change. My hands shook for a week. It wasn't raining. It rained that night.
-
-<Renard, a Taster of Berries> Soberries used to be medicine. Now the Aleforge courts list them as a weapon.
-
-<Wei, a Roto Noodle Seller> Seven philosophers run Roto. I've served noodles to eight.
-
-<Junko, a Roto Rent Collector> There's a shack at the very bottom of Roto, below the waterline. Rent's paid every year. In wet coin. I slide the receipt under the door and the door slides it back.
-
-<Hideo, a Roto Antiquities Porter> They keep Xi's first counter in the market hall. Plain plank of wood. Every merchant touches it for luck. There's a groove worn in it the shape of a hand with six fingers.
-
-<Tomiko, a Roto Lantern Maker> The lanterns on the east docks all lean the same way. There's no wind. I've started sleeping on the west docks.
-
-<Casimir, a Red-Earth Miner> The red-earth mineral glows because it's hot, the foreman says. I put my hand on it. It's not hot. It's a pulse.
-
-<Pascal, a Bell Tuner> The bell in Patmos is made of Roto red-earth. Hit it once, it rings. Leave it alone, it also rings. Quieter. You need a stethoscope. I wish I'd never bought one.
 
 <Brother Clovis, a Friar> A Friar must judge the market with a keen eye and a strict hand. I've also got a sweet tooth, and Beastwatch is when the bun lady comes.
 
@@ -1856,15 +1258,7 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Blanche, a Providence Shutter Seller> Business is always good the morning after Hangover. Everyone wants shutters. Nobody says why. They all look at their knuckles.
 
-<Kasper, a Vanity Street Doorman> Cardinal walked by in slippers last night, humming a shanty. A filthy one. He knew the third verse. NOBODY knows the third verse.
-
-<Dame Cutlass, a Shanty Grandmother> I knew the Cardinal's mum. She'd the same voice. She could order a round from two ships away.
-
-<Cardinal Addy> I have been asked whether I miss Shanty Town. I have been asked by a man with my childhood boots on. We'll be speaking privately.
-
 <Hunk the Monk> Hunk read book. Book was upside down. Hunk turn upside down also. Book good.
-
-<Hunk the Monk> Small boy run past Hunk very fast. Hunk chase. Hunk now in different town. Please tell Cardinal.
 
 <Sister Bertha> I'm not one to spread rumors, but I'd like everyone to line up in order of height so I can do this efficiently.
 
@@ -1872,103 +1266,33 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Ottilie, a Penitent> I told Sister Bertha my secret in confidence. The town crier had it before I'd put my hat back on. He'd added a tune.
 
-<Vlad the Kisser> My mother came to my show at the Theocrat. She heckled. She got a standing ovation. She's got Lagerhorns now.
-
 <Theo Marsh, a Theocrat Regular> They serve the final tonic call at midnight at the Theocrat, and then Vlad comes on. I've seen men choose sleep. In PROVIDENCE.
-
-<Fin> I know what's under the Jui Vuitton shop. I know who the lady at the window is. It'll cost you two hot chocolates and one's got to have cinnamon.
-
-<Fin> I raced Prejac. I won. Prejac says I didn't. Prejac's a horse, who you gonna believe?
 
 <Obvius Dickstein> My son is not "running amok." He is on a very aggressive walking schedule.
 
 <Rachel Zlurs> I've changed the sign. I've changed it four times. There's just no good way to write it.
 
-<Undercover Neville, an ASDU Man> I've been trying to reach Rachel Zlurs for weeks. I went in as a customer. I've now got nine belts and no intelligence.
-
 <Dig Dug, Foreman at the Basin> Lad asked me what the gold's for. I said the Treasury. He asked what the Treasury's for. I've not slept.
-
-<Sefton, a Canary Keeper> Mine canary came up yesterday singing a song we never taught it. It's a good song. The men are whistling it. I'd rather they didn't.
-
-<Aberama Bong> The Fianchetto was silent for one full minute last night. A man had put his king in check himself. We were trying to work out if it was genius. He'd passed out on it.
 
 <Pope> People ask do I regret leaving the Crimson Cutters. Kid, I regret the tomato sauce. We had something with that sauce.
 
 <Pope> I got a guy says he can fix my lungs. I got a guy says he can fix that guy. This is how it was in the old days.
 
-<Enzo, a Vanity Street Cook> Pope's secret sauce recipe is in a safe in the Big Ole Pipe. Four men have tried to crack it. Pope just makes them dinner.
-
 <Krag, a Crimson Cutter> I put my best lads on that King Jack. Best rapper we ever had. Worst fighter. You can't rhyme your way out of a rooftop, son.
 
 <Wagwan> Mi gi King Guinnie a big mace one time. "Wagwan's Whopper." Now every man inna Block want one. Mi seh nah man, yuh haffi EARN di Whopper.
 
-<Wagwan> Pilsner come in, order fish, tell di fish him life story, den apologize to di fish. Mi nuh charge him. Dat was theater.
-
-<Delroy, a Blue Durag Seller> Every man in Owe Block bought a blue durag after the Seaside Circus won. The next week I sold them all red ones. I don't take sides. I take coin.
-
-<Mistress Fennimore, an Owe Block Landlady> Three Liquor Kings rented my rooftop for a gang war. They left it cleaner than they found it. Bullet holes, yes. But they swept.
-
-<Officer Brandt, Owe Block Police> We chased Buke through six alleys. He stopped to help an old lady with her shopping. So we stopped. Then he started again. Fair's fair.
-
-<Gertie Plum, a Chicken Breeder> Chicken Jockey is a noble sport and my birds are athletes. This one's Thunder. He's retired. He's got a book deal.
-
-<Yara, a Chicken Jockey Champion> King Seamus entered the Chicken Jockey under a fake name. The name was "Seamus Bonehardly." We let him ride.
-
-<Lemuel, a Relic Guard> The Sword of Passion hums if you hold it near someone who's in love. I tested it on the whole street. It's just the baker. It's the baker and everyone.
-
-<Hesketh, a Museum Polisher> One of the Owe Block relics is an Ancient Pot. I cleaned it. There was soup in it. The scholars are furious. It was good soup.
-
-<Magnus, a Hoegaarden Embassy Doorman> Six men banged on the embassy door at midnight shouting "SANCTUARY." I said it's a pull, not a push. We lost four minutes.
-
-<Friar Leo> There are documents here that would shake the Church to its foundations. There is also a very good cheese. Visitors only ever ask about the cheese.
-
 <Brother Silas, of the Church of the Monk> Wagwan tells me everything. EVERYTHING. I've asked him to stop at the edifying parts.
-
-<Baba Paku> I have been to the bottom of the sea, the top of the Aelder, and a wedding in Name. I brought the word of the unknown to all three. Also canapés.
-
-<Lady Pomfret, a Bride of Name> We don't know who invited Baba Paku. He gave a lovely speech. Three of the bridesmaids are armed now.
 
 <Exavian Boniford> I turned a heckler's pride into a frog, yes. But look how he takes care of it. He's a better man.
 
 <Sorcha, a Fortune Skeptic> The pig told my fortune: "You will meet a pig." I said that's you. He said "that's one of the thirty percent."
 
-<Quimby, a Frog Doctor> I've a waiting room full of men with the same complaint, and every one of them croaks when I say "next."
-
 <Clarence, a Tooth Fairy Skeptic> Lighthouse is a kraken's tooth, right? So somewhere there's a kraken with a gap. And it knows where we live.
-
-<Mr. Nevahadda Boner> A stranger told me a tale from across the sea so sad I closed the bar for a minute. That's the only minute we've ever been closed. We don't discuss the minute.
-
-<Tilly Crabb, a Tooth Inspector> I climbed up inside the lighthouse to check the walls. There's a cavity on the third floor. It's got a little door.
-
-<Salude Gonzalez, a Painter in an Attic> Today I painted the alley. A man in the alley looked up and I painted him looking up. He hasn't moved since. I am trying to paint him leaving.
-
-<Iso Krappenschitz's Maid> Lady Krappenschitz sent back a soup for being "familiar." Not the taste. She said it had addressed her by her first name.
-
-<Freddy Hog> I don't sell ordinary hogs. This one tells time. That one lies about it. You'll need both.
-
-<Bartram, a Pie Man> I'll not put a Freddy Hog in a pie. One asked me what was in the pies. I said "not you, sir." I called it sir.
-
-<Lady Edgermire> A woman paid me with her laugh. It was a good trade. But it goes off by itself now, in the jar, at night.
-
-<Alwin, a Curious Neighbor> There's no stairs in the Witch Doctor's tower. I asked how she gets up. She said, "how do you get down?" I've been careful around her since.
-
-<Freddy Beerbell> They named a bell after my family and a beer after my nose. I'd have liked it the other way round.
-
-<Scummy Bumbadill> They say I'm not to be trusted. I've never been caught, have I? So which is it?
-
-<Cheff Bigmeat> The Color Guard marches on its stomach. I'm the cook. I'd like a word with whoever keeps marching on it.
-
-<Cpt. Lincoln Dillydally> My ancestor planted the first flag on this island. He planted it upside down. We have never spoken of it to outsiders. You did not hear it from me.
-
-<Hornithan Buttlube, Comptroller of Old Aleforge Municipal> I have sent the mayor two hundred invoices. He returned one. He had drawn a duck on it. It was marked "paid."
 
 <Sheriff Edward Cocaine> I've had a tip about a crime tomorrow. I'm leaving today so as not to be rushed.
 
 <Mordecai, a Clerk at Old Aleforge Municipal> Someone came in to register a complaint. In all my years. We gave him a chair, a biscuit and a tour. He's withdrawn it. We're heartbroken.
-
-<Reg, a Brewery Rat Catcher> Rats at the Tankard are the fattest in the Isles and they can hold their drink. I lost to one. Best of three.
-
-<Sorley, a Hops Dealer> Wepple bought a pound of something from me he wouldn't name, and paid double for me not to name it either. So I'll just say it blinked.
 
 <Glub Tuppus Wepple> I've been a brewer fifty years. I've been robbed once. I've been sorry every day. Those are three different barrels and I drink from all of them.
 
@@ -1976,93 +1300,23 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Old Salty> Some scholar asked me how I lost me limp. LOST it? I've still got the bastard! It's the leg I can't find some mornin's!
 
-<Old Salty> They say the soul's worth more'n gold. I sold mine for a ham in '31 and it was a fuckin' beautiful ham.
-
 <Old Salty> Young lad asks me what's the secret to a long life at sea. I told him: don't fuckin' drown. He wrote it down! What are they teachin' em!
-
-<Salty's Landlady> Old Salty's owed me rent for eleven years. He pays in stories. I've heard them all. He's now charging me.
 
 <Whorehey> A man came in crying, and I sang. A man came in singing, and I cried. It was a strange night. We sold a lot of tacos.
 
 <Whorehey> In my country they made sobriety the law. Here, they make a man King for drinking. I kiss the ground of this terrible, beautiful cliff.
 
-<Bones McGill, a Drinking Dutchman Regular> The Drinking Dutchman's haunted, but only the stool by the window. We sat a tax collector there. He's haunted now too, he left with it.
-
-<Ol' Cummer> I once got a Providence tithe ship so drunk they gave ME the tithes. They still send me a card at Providas.
-
-<Lips, a Retired Crewman of the Randy Stiff> Captain Cummer's first treasure was a Lagendale chamber pot. Scholars offered him a fortune for it. He said he's still using it.
-
-<Captain Handsy> I sit on the Windsunk Council and I vote with my hands. Both of them. It counts twice. Nobody's caught it.
-
-<Morty, a Windsunk Clerk> No one knows how many sit on the Windsunk Council. I take the minutes. There's always one more cup than captains.
-
-<Captain Bonkers> The teeth in my jar belong to a ghost! He's come asking for them back! I said which ones! He couldn't say! He had no teeth!
-
-<Captain Chugga> Folks ask how the Brine Tankard tastes. Like the sea. Folks ask why I keep drinking. There's got to be a bottom.
+<Ol' Cummer> I once got a Providence tithe ship so drunk they gave ME the tithes. That's not piracy. That's hospitality.
 
 <Jasper "no Eyes, all-Hands"> I can't see you, friend, but I can hear your purse, and it's telling me you'll be buying.
 
-<Dregs, a Cave Bat Keeper> The Council's cave drips. Always has. Lately it's been dripping upward. The captains have moved their chairs and said nothing.
-
-<Otto Greava's Mother> My Otto stole a whole fleet and still can't write home. "Big Mast." I'll big mast him.
-
-<Fiddler Quayle> Red Molly Fentkin laughed at my song. Nobody's heard her laugh in ten years. The lantern on her ship lit itself. The song was about a lantern.
-
-<Keir, a Hangman's Apprentice> Folk go off the cliffs at Shanty by order of the Council. One came back up. Dry. He said they'd sent him to the wrong cliff.
-
-<Tansy Rook, a Coral-eyed Cousin> My cousin came back from the deep with coral where her eyes were. She says she sees better. She says there's a town down there. She says it's got a mayor who turns up.
-
-<Hush, an Ashen Oath Informant> The Ashen Oath have got a list. I've seen it. Six names at the top. Pilsner's been crossed off nine times already.
-
-<Marl Toomey, a Bonfire Builder> A quiet man in grey asked me what burns hottest. I said gossip. He didn't laugh. He bought all my pitch.
-
-<Squall Annie, a Storm Reader> There's a storm coming off the south that's going the wrong way round. I've read storms for forty years. This one's reading me.
-
-<Diggory, a Barnacle Scraper> Scraped the hull of the Kraken's Whore for King Buke. Found a love letter stuck to it. Waterlogged. Signed with a sucker mark.
-
-<Gudrun, a Net Blesser> Fish have been swimming in a circle in the Gulf of Aleforge since last keg. Same circle. Same spot the great beast went down.
-
-<Bosun Teague> They towed the beast's shell ashore and built a bar in it. They cut the beast loose and let it sink. Nobody's ever gone down to check it stayed.
-
-<Pell Harrow, a Beam Counter> The Shell Tavern's grown. I measured it for new carpets. It's a foot longer than it was in my father's day.
-
-<Hamond, a Shell Tavern Cook> There's a warm wall in the Shell Tavern kitchen. I prove my bread against it. It rises beautifully. In time with something.
-
-<Sackbeard's Great-Great-Grandniece> Family says Sackbeard's real treasure was the friends he made. Drake killed him. So there's the value of that.
-
-<Bellamy, a Sea Shanty Purist> "Sackbeard's Sails" has nine verses. The tenth was cut. My grandad knew it. He'd only hum it, and he'd face the wall.
-
 <Ruben, a Cutlass Collector> Buke and Jagerbauhm lost Sackbeard's cutlass in a fight over it. Each one says the other had it last. I've got eleven of them, all genuine.
 
-<Corisande, a Shipwreck Bride> I married a man from Dead Man Hallows. He never talks about his ship. He never takes his coat off. It's never dry.
-
-<Aldric Pen's Descendant> Great-grandfather walked into the Southern Desert to finish his notes. The notes came back. They're still coming. One a year.
-
-<Mustafa, a Sand Reader> I found a wheat stalk growing in the Great Southern Desert. One. Green. I put a fence round it, and in the morning there were footprints inside the fence and none outside.
-
-<Hollin Frey, a Snow Guide> Every Veilfrost I take folk to see the lights at the Brandywine Brush. I tell them it's a natural wonder. They ask why I'm holding salt.
-
-<Tuck Yarrow, a Lantern Boy> If you're lost in the Brush in Veilfrost and someone offers you a hand, count the fingers. If it's the right number, count again.
-
 <Mother Sedge, a Hedge Witch> The nymphs and gnomes made the Veilwalkers to protect them from us. I ask you, what do you make to protect the Veilwalkers?
-
-<Ansgar, a Gnome Spotter> I saw a gnome loading a cart outside Wolendi. He saw me. He held a finger to his lips. My hat's been full of wind since.
-
-<Delphi, a Barometer Maker> Two brothers sell all the wind in Pintland and they aren't speaking. That's why it's been so still. Send a card to both.
-
-<Guster Derecho> The West Wind knows my name. The East Wind knows my brother's. There's a North Wind up here some nights that knows everybody's.
-
-<Captain Odalys of the Albatross> We ran into turbulence over the southern waters. It apologized. In Blowish.
-
-<Klaus, a Glider Spotter> The Bellows gliders used to fly at night. Now they come at noon and circle the castle. Mr. BBL thinks they're spying. I think they're admiring.
-
-<The Pale's Former Barber> I may not say who the Pale is. I may say he moisturizes.
 
 <Oooleth, a Regional Kegmaster> Oooo-oo? Ooo. (He says your best beer is "adequate" and he's sorry for your loss.)
 
 <Tobin, an IPA Sympathizer> I had a Bellows IPA and I LIKED it. There, I've said it. My wife's taken the children to her mother's.
-
-<Inspector Gorse, of the Special Drinkers Unit> We seized forty crates of illegal Bellows IPA. We've been guarding them for two seasons. Nobody's stolen any. Nobody's even come close.
 
 <Reinhold, a Stout Pilgrim> I climbed to Bar Bastion for the finest stout in the world. It was. I cried. They banished me. Tears don't smell of stout.
 
@@ -2072,73 +1326,21 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Guisepee, Vintner of the Taverna> My grandfather had a holy vision of a city of order across the sea, and he sent it wine. I've read about Providence since. I think perhaps the vision was a warning.
 
-<Arno, a Hogwilly's Squatter> Hogwilly's is still standing. Six chairs round a cold hearth. I sat in one and it was warm. I moved to the next one. Also warm.
-
-<Marina, a Poopwata Basin Diver> The water at Poopwata Basin lets you breathe, and nobody knows why. I swam to the bottom. There's a second bar. It's better.
-
 <Hal, a Hermes Foot Hopeful> I trained three years to win a drink at Hermes Foot. Came second. They let me smell the glass.
 
-<Le Bong Drank's Agent> He's only to be summoned to save the world. Last keg somebody summoned him to open a jar. He opened it. He was very decent about it.
-
-<Orlaith, a New Haven Dreamer> I dreamt of a purple fountain and six long halls. When I woke, my feet were wet. I've since drawn the seventh hall. I wish I hadn't seen it.
-
-<Septimus, a Monk Historian> A whole order of monks built the Cloister and vanished overnight. Their beds were made. Their soup was hot. There was one extra bowl.
-
-<Vesper, a Cloister Gate Pilgrim> I asked a Fayte Druid what The Fayte is. He poured me a drink so old it had no name. I've been standing at this gate ever since. It's been lovely. What year is it?
-
-<Ulric, a Fayte Druid> You worship the Brewmaster. We worship what he was afraid of.
-
-<Hector Pym, a Dice Monk> The lights in the Cloister wall decide men's fates by number. I asked them about Pilsner. Every light went on. Then they went out and I had to find my own way home.
-
-<Meredith, a Fence Painter> Closest I ever got to the locked Cloister was the fence. I painted it white. In the morning it was painted from the inside.
-
-<Rafferty, a Warden Egg Skeptic> People say Fentmaxxer had an egg down there. I say if there was an egg there'd be a shell. Then they showed me the shell. I say it's a bowl.
-
-<Celia, a Telescope Cleaner> Fentmaxxer's big telescope still tracks something across the sky every night. There's no engine in it. I just wipe the lens.
-
-<Barnaby Trout, a Newport Smoker> There's a black market in Fentmaxxer's old Newports. One of them'll get you any secret Rollo's ever heard. Two'll get you Rollo.
-
 <Yolanda, a Gravel Pit Prophet> The Six killed the Beast under the Cloister, the darkness under the mountain and the king under the library. Has anyone asked what's under the Tankard?
-
-<Ernest, a Tankard Cellarman> The magic spring under the Tankard ran backwards for a minute last Lagerhorn. All the mugs filled up. Best minute of my life. I've told no one. I've told you.
 
 <Phoebe, a Drunken Trials Contestant> I entered the Drunken Trials last year. I remember the opening bell. I'm told I came fourth. I'm told I'm engaged to third.
 
 <Barnabus Crewe, a Trials Bookmaker> Next Trials, I'm giving evens on Jagerbauhm, five to one on Buke, and a hundred to one on Pilsner remembering it.
 
-<Hatty, a Wall Engraver> I etch the winners' names in the Tankard wall. There's a name up there already, for next year. I didn't put it there. I'm not saying whose. He'll be unbearable.
-
 <Dorset, a Brewmaster's Day Drunk> Brewmasters Day, no work's allowed. I saw a man arrested for sweeping. He'd only dropped his pint. They let him go on compassionate grounds.
 
 <Livia, a Liquor Day Historian> Liquor Day's named for a captain who washed up with a full flask. FULL. Shipwrecked for days with a full flask. The man was a saint or an idiot, and we've honored both.
 
-<Gareth, a Hoppy Holidays Survivor> Pirates put their feuds aside for Hoppy Holidays. They hang them on pegs by the door. I took the wrong one home. I've been angry at a man called Dirk ever since.
-
-<Dirk> I keep getting letters from a man named Gareth and he is FURIOUS.
-
-<Wick Corrow> I've been in Shanty forty years and nobody's ever asked what I do. I'd like to keep it that way. Forget I spoke.
-
-<Corvine Ashe> If a crow lands on your sill in Shanty, tell it a lie. The truth, it takes back to someone.
-
-<Luill> I sold my shadow at the Boney Bazaar for a good price. The fellow who bought it is having more fun than I ever did.
-
 <Squipo's Admirer> I don't know what kind of animal Squipo is, and at this point it'd be rude to ask.
 
-<Patty Lou, a Boney Bazaar Chef> I've cooked in nine countries and been asked to leave eight. Ninth one doesn't exist anymore. Unrelated. Soup's ready.
-
-<Desmond, a Barley Road Pilgrim> Drake promised a road from Aleforge to everywhere. It ends in a field. There's a bench. Folk go there to sit and think about what might've been. It's quite busy.
-
-<Evadne, a Toll Dodger> Road toll went up by half, so I swam it. Got home and there was a fellow on the beach asking for the swimming toll. It was Anqoak.
-
 <Philbert, a Riddle Seller> A riddle for you: what has six heads, no plan, and an army that's mostly goat? Aleforge's foreign policy.
-
-<Marguerite Voss, a Wax Sculptor> I made wax figures of all six Kings. In the summer heat they melted into each other. Most accurate thing I've ever done.
-
-<Hodge Minor, a Ditch Digger's Son> Dad dug a hole and found a road. Dug under the road and found another road. Dug under that and found a boot with a foot in it that said "mind out."
-
-<Agnetha, a Sleepwalker> I woke up at the edge of the Whiskey Shallows with a cup in my hand. It's happened to six of us now. We've started bringing blankets. And cups.
-
-<Tam Brody, a Shallows Fisherman> I caught a crown in the Whiskey Shallows. Not one of the Six's. Older. I threw it back. It'd been warm, like someone had only just taken it off.
 
 <Gossip Marge> I heard a rumor about a rumor. Turns out the first rumor started the second one so folk would stop talking about the first. So who's talking about the first?
 
@@ -2146,22 +1348,730 @@ Tammy the Tavern Wench: When no one is looking, I like to skinny dip in the Bloc
 
 <Benny Blogun> A wrestler asked me what happens if he falls off the Yen. I said you're in the sea, son. He asked what happens if he wins. I said same, but richer.
 
-<George Big Bush> A lost traveler asked me which way out of the Brush. I asked him what he was drinking. That was six years ago. He does the dishes now.
-
 <Timmy Twococks> A fella came down the sewer asking for me by my old name. I haven't got an old name. I've got nine.
-
-<Mr. Rodger Light> The 8th Sin has one rule: no confessing at the bar. We had a priest in last keg. He cleared the room.
-
-<Ximon, a Big Pipe Regular> Pope blew a smoke ring at the Big Ole Pipe that hung there for two days. We hung coats on it.
-
-<Judith, a Bar Boosy Barmaid> Nobody ever starts the night at Bar Boosy. Nobody ever plans to come. And yet every single one of you is here by last orders.
-
-<Alfie, a Jui Vuitton Clerk> A lady came into the shop and asked if the bags were real. I said ma'am, you can see the bag. She said that's not what I asked.
-
-<Wystan Miller's Biographer> They called his reign the Golden Taps. I found out why. He had the taps painted. The gold's down the back of the wall and I've said too much.
 
 <Ingram the Hermit> I was trapped below for a great many years. I have come up, and looked about, and met the Six. I should like to go back down.
 
-<Harriet Stubbs, a Hermit's Nurse> Old Ingram asks after his advisors every morning. We tell him they've been dead for centuries. "Good," he says, and eats his egg.
+<Abner, a Royal Historian> All we know of the Liquor King called Beef is that he was called Beef. I've written forty pages on him. It's mostly margins.
 
-<Elric Stein's Last Taverner> King Elric sent taverners to every corner of the Isles. My family's still at our post. Nobody's ever come in. We open at noon.
+<Bess Tolliver, a Beef Enthusiast> People ask who my favorite Liquor King is. Beef. No scandals, no debts, no speeches. Just Beef.
+
+<Tibalt, a Portrait Restorer> Ulthar Goldbrew never drank a drop and still won the Drunken Trials. Nobody knows how. I say he's the only one who could count the votes.
+
+<Nerys, a Tapestry Mender> Cedric the Vicar told everyone he was the Brewmaster Deity reborn. Then they cut his head off and the ale fountain overflowed. You couldn't ask for a clearer review.
+
+<Adcock's Admirer> After Cedric lost his head, King Adcock invented the mayor and the chancellor so no one man could ruin everything. Now it takes a committee.
+
+<Lorna, a Castle Historian> Ingram the Hermit's advisors ruled for forty years pretending he was still on the throne. These days we've a mayor who's never in, and nobody even bothers to pretend.
+
+<Dex, a Daori Garrel Chambermaid> Longest reign of the Middle Kings, Ingram, and he spent it stuck in the Taprooms. Best forty years Aleforge ever had. Draw your own conclusions.
+
+<Millicent, a Brewers Guild Clerk> King Percy Tapper died in a brewing accident early in his rule. Around here we call that natural causes.
+
+<Hollin, a Keg Roller> Bram Hallis called off the Drunken Trials so his son could have the crown. Imagine cancelling a party for your own boy.
+
+<Barret, a Square Sweeper> Frenic Hallis built the Sackbeard Memorial Well and made friends with Shanty Town. Both have been a bit damp ever since.
+
+<Trodon's Apologist> Everyone calls Trodon Hallis weak and sickly, but he gave us Brewmasters Eve AND Brewmasters Day. What did the healthy ones ever give us?
+
+<Wystan Miller's Biographer> They call it the Golden Taps because Wystan Miller could trade with Fenwick, Shanty and Roto all at once. Our lot can't agree on lunch.
+
+<Elric Stein's Last Taverner> King Elric Stein conquered the Isles without a sword. He just kept opening pubs until everyone was from Aleforge.
+
+<Joan, a Tunnel Skeptic> King Oswain O'Fern trusted nobody, so he secretly dug a tunnel to everybody. That's the most Aleforge thing I ever heard.
+
+<Shorelan's Defender> King Shorelan Herb threw one brewer out of town over a tonic, and that brewer went and founded Providence. Worst eviction in history.
+
+<Calder, a War Buff> Scab Plindor II dreamed of being Aleforge's savior and lasted a matter of days. Dream smaller, that's my advice.
+
+<Rusk, a Watchtower Guard> Plungos of West Pint won the war, hosted the Trials and gave up the crown on purpose. On PURPOSE. They don't make them like that now.
+
+<Fern, a Vision Skeptic> Isadora Beerchelli foretold the Long Thirst and the Age of Six Kings. You'd think she'd have mentioned which one was worse.
+
+<Sorrel, a Barmaid's Daughter> Only one woman's ever won the Drunken Trials, and they spent her whole reign arguing over what to call her. Her name was Isadora. Start there.
+
+<Brindle, a Candle Seller> Hilgaard the Wildman had no home and won a castle. Then the prohibitionists got him. That's a whole ballad and nobody's written it.
+
+<Corwin, a Temperance Historian> King Scipium was born in Aleforge, schooled in Providence, and used his last act to abolish the Drunken Trials. And that is why I tell parents to choose schools carefully.
+
+<Pella, a Widow of Aleforge> When a man round here can't keep his trousers on we call him Cromwellian. I've used the word four times this keg.
+
+<Thaddeus, an Old Drinker> My grandad lived his whole life inside the Long Thirst. Never saw a Liquor King. When I described ours to him, he said he'd had the better deal.
+
+<Hester, a Cheesemonger> Fifty one years without a Drunken Trials, and when they finally held one, the winner was too drunk to find out. That's how you know the magic was back.
+
+<Greer, a Tour Guide> The first six-way tie in the history of the Trials gave us six Kings. A coin toss would have saved us so much money.
+
+<Teagan, a Trials Steward> The ale at the Trials can't give you a hangover or poison you. It just makes you do the things you'll be remembered for.
+
+<Marlow, a Trials Spectator> You collect Ale Points at the Drunken Trials and spend them making other men drink. It's the only currency in Aleforge that's held its value.
+
+<Hatty, a Wall Engraver> The winner's name gets etched into the wall of the Gilded Tankard. Some of them can even read it the next day.
+
+<Arlo, a Lager Hauler> Jagerbauhm took the crown on a tiebreaker. After all that ale, it came down to who could still find the table.
+
+<Moira, a Gilded Tankard Barmaid> The more Gregor Ashford drinks, the further back his stories go. By last orders he's telling you about things from thousands of years ago, and you do wonder how he knows.
+
+<Yorick, a Wheelwright> Gregor Ashford's father was a shipwrecked hero, and he passed down all he knew. I got a hammer from mine.
+
+<Effie, a Poultry Keeper> Gregor's too drunk to play most nights. But then he starts talking history, and you wish he'd go back to playing badly.
+
+<Tugller> I found a man in my secret passage and gave him a job. People ask how you staff a hidden bar. That's how.
+
+<The Beggar> I can't take up my father's trade on account of not officially being his son. So now I pour drinks under an inn. Funny how the craft finds you.
+
+<Pim, a Ballbuster Inn Lodger> The Beggar leaned on a sideboard at the Ballbuster Inn and fell into a better life. I've leaned on every bit of furniture in that place. Nothing.
+
+<Florrie, a Barmaid> Everyone knows the Beggar's Wepple's boy. Wepple's the only one who goes quiet when you say it.
+
+<Billy Ball Buster> The best and only inn in Aleforge. People say it's only the best because it's the only. I say it's only the only because it's the best.
+
+<Corbin, a Patient> Lady Edgermire will heal you, but the price is always strange. My brother says she's got Veilwalker ties. My brother's leg works now, so he can say what he likes.
+
+<Samuel Supplebottom> Never a late delivery. I do not say it to boast. I say it because I would not survive the alternative.
+
+<Lottie, a Postmistress> Prejac gets the mail there so fast folk have no time to look forward to it. Imagine being too good at your job. Couldn't be the mayor.
+
+<Piggly Wiggly> The Color Guard goes back to the very founding of Aleforge. The founders are gone. The guarding continues.
+
+<Belinda, a Municipal Typist> The offices at Old Aleforge Municipal have no power at all, and they've been run by the same families since the founding. We call that tradition. In Roto they'd call it rent.
+
+<Hornithan Buttlube, Comptroller of Old Aleforge Municipal> My ancestor Bigbag-o built this town's finances. I have been told my position is "honorary." I have filed that remark under "expenses."
+
+<Sheriff Edward Cocaine> My ancestor Peedrick was the first law in Aleforge. I'm told I'm the last thing anyone calls.
+
+<Cpt. Lincoln Dillydally> A Dillydally planted the first flag on this island. They may call my office honorary. I call it unfinished business.
+
+<Dusty Shidiz, a Krappenschitz Footman> The Krappenschitz family are the soberest people in Aleforge and the least liked. I don't believe those are two separate facts.
+
+<Tanka Jahari, a Krappenschitz Housemaid> There's a painter in the attic you can only reach by a ladder in the alley. That's rich people for you. They'd sooner build an alley than say hello.
+
+<Salude Gonzalez, a Painter in an Attic> I live above the finest estate in Aleforge and enter it by an alley. Every artist will tell you this is normal.
+
+<Freddy Hog> Best quality, and the freakiest. That's not two kinds of hog. That's the guarantee.
+
+<Marsh, a Hog Buyer> I went to Freddy Hog's for a normal hog. He looked at me like I'd asked a baker for a rock.
+
+<Merle, a Brewers Lane Grandmother> A different family hosts the Hall of Ale feast each month and shows off a new brew. We all say it's wonderful. Then we all walk home and tell the truth.
+
+<Orla, a Lighthouse Sweeper> The lighthouse is a tooth a man pulled out of a kraken as a favor. It thanked him, too. You don't get manners like that on land.
+
+<Tilly Crabb, a Sailor's Wife> Sailors rip out their own bad teeth at the lighthouse and toss them in the sea for luck. Once they've none left they never sail again. My husband's down to three. I'm counting.
+
+<Mr. Nevahadda Boner> They blame my bar for every rumor in Pintland. I only pour the drinks and listen. The rumors walk in on their own legs.
+
+<Peg, a Boner Bar Regular> Half the travelers bound for Aleforge never get past the Boner Bar. I'm told the rest of the town's lovely.
+
+<Rafe, a Wolendi Delivery Boy> Blacksmiths buy our wind so they needn't pump the bellows, and smokers buy it for the perfect draw. I deliver air to men who are too tired to breathe hard.
+
+<Nellie, a Breeze Buyer> You can buy a pouch of breeze at Wolendi and it keeps your hearth warm all night. I've been married twenty years and never had that said about me.
+
+<Ansgar, a Gnome Skeptic> Some folk say the Derechos are just unusually tall gnomes from the Wildlands. I say if you're that tall, you're not a gnome, you're a man with a hat.
+
+<Gale Derecho> My brother calls them "visions" in that voice of his. The centaurs warned me he would.
+
+<Guster Derecho> Gale's built shrines to the sprites that talk to him. I took a deep breath. That's my whole comment. In my trade, that's a week's wages.
+
+<Jessamy, a Wind Farmer's Hand> How do the Derechos bottle the wind? That's the most precious secret in the family. I've worked there for years and all I can tell you is that it's breezy.
+
+<Quen, a Stormveil Rigger> The Albatross needs barrels and barrels of Wolendi wind to stay up. The old Cloudrunners managed better, and nobody alive knows how to build one. We call this progress.
+
+<Lysander, a Cloudrunner Pilot> There are two Cloudrunners left in the world and the men who knew how to make them are long gone. I'd say no pressure, but I'm the one steering.
+
+<Captain Odalys of the Albatross> We were the first foreign ship the Bellows Nation let near its coast in living memory. Then they offered us a drink, and we understood why nobody had stayed.
+
+<Sten, a Coast Watcher> The Bellows folk can fly, they've got machines we can't explain, and they use all of it to make bad IPA. That's what frightens me. The commitment.
+
+<Kenna, a Roto Linguist> Blowish is nearly all long "ooo" sounds, more chant than talk. I studied it for years. My neighbors think I'm haunted.
+
+<Una, a Bellows Trader's Widow> In the Bellows Nation, the worse the IPA, the more they respect the brewer. My cooking would make me queen.
+
+<Klaus, a Glider Spotter> Aleforge is watching the Bellows Nation. Providence is watching the Bellows Nation. Neither of them can say why it's come calling. Have we thought about asking?
+
+<Gwen, a Customs Inspector> The leader of the Bellows Nation is called the Pale and nobody here can name them. I've met the folk. "The Pale" doesn't narrow it down.
+
+<Brannoch, an Ale Bean Smuggler> No religion allowed in the Bellows. Just the nation and the brew. Take out the word "nation" and you've got Aleforge.
+
+<Inspector Gorse, of the Special Drinkers Unit> Smuggling IPAs north is illegal. I've tasted one. I'd say it's also a cry for help.
+
+<Hodge, a Ditch Digger> Drake promised us a Barley Road to connect Aleforge with everyone. Then he got banished across the sea. No road goes there.
+
+<Cuddy, a Tariff Man> Drake put a flat tax on Veilwalker gifts and a far worse one if you smuggled them. It's a hard thing, taxing a gift from people who don't use money.
+
+<Isla, a Beachcomber> Say what you like about Gideon Drake, he showed up. The bar for mayors has moved since then, and it's moved to inside a bar.
+
+<Harkin, a Ferryman> They banished Drake to Vodkonia instead of locking him up. A man who lives for hundreds of years. I'd have thought that through a little longer.
+
+<Dov, a Whaler> Drake cursed his crew, banished them to hell, and then ran for mayor. And folk say nobody can move on from a bad job.
+
+<Garrow, a Dock Philosopher> Drake hunted those factory artifacts to keep the portal shut, and it was the artifacts that sank him. A man can be right and still end up in Vodkonia.
+
+<Pearl, a Dockside Poet> Sackbeard spent his last gold on eleven captains to kill one beast. He got the beast, the bar and the glory. It was the first mate that got him.
+
+<Bosun Teague> Four of the eleven ships went down fighting the great beast. We've built a tavern in the shell. If that's not a wake, I don't know what is.
+
+<Bellamy, a Sea Story Purist> Sackbeard's mast fell flat across his deck, so he turned the ship and used it as a spear. Some men see a wreck. Some see a plan.
+
+<Colm Reed, a Deckhand> Sackbeard's first ship as a pirate was one he stole from his boss on his birthday. I got a cake.
+
+<Fionn, a Merchant Sailor> For a while there were no ships left at sea and Sackbeard thought they were all scared of HIM. Turned out it was the monster. That's got to sting.
+
+<Hilda, a Soldier's Granddaughter> They tell you Sackbeard killed the beast. They don't tell you he attacked the Veilwalkers after. Statues are always carved from the front.
+
+<Ruben, a Cutlass Collector> Sackbeard's armor and axe went to Pilsner. His dagger went to Jagerbauhm. All that history, and it's in the hands of two men who lose their shoes.
+
+<Oswald, a Battle Veteran> I was at the Battle of Aleforge. The crew couldn't die, the Kings kept dying, and somehow we won on points.
+
+<Rosalie, a Bandage Roller> Pilsner died three times in the last battle and the ale brought him back each time. I've been a healer all my life. I've started carrying a flask instead.
+
+<Winnifred, a Battle Widow> Buke worked out you could shut the portal with the same artifacts that caused it. The strongest man in the room, and he's the one who did the thinking.
+
+<Jonty, a Signal Boy> Jagerbauhm flew onto a ghost ship with wings and a firecracker and closed a gate to hell. Then the sun came up. I've never been that drunk or that useful.
+
+<Mortimer, a Portal Inspector> The portal's closed. Jagerbauhm put the artifacts in exactly the right places. We've all agreed not to ask how he knew.
+
+<Perdita, a Mourner> The Six planned a national funeral for John Cum. Whatever else they've done, they knew who filled their cups.
+
+<Ozias, a Wall Scrubber> John Cum wrote "burn it down" all over his walls and then he burned it down. You can't say he didn't tell us.
+
+<Delaney's Old Neighbor> John Cum was never the same after Delaney passed. We all noticed. We all said "poor John." Nobody went round.
+
+<Wrenna, a Cumstead Milker> The Johns turned out to be half Veilwalker. All those years we thought it was good soil.
+
+<Pitt, a Field Hand> We blamed curses for the blight in the Cumstead. It was sludge from the old Factory. I'd have preferred a curse. You can apologize to a curse.
+
+<Humbert, a Cumstead Farmhand> We used to hear a noise under John Cum's house, and he had no cellar. Turned out he did. That's not less strange.
+
+<Opal, a Barley Buyer> The Veilwalker blessing was on John Cum, not on the farm. Rump inherited the dirt.
+
+<Josiah, a Farmhand at the Cumstead> Rump's got his brother's fields, his brother's house and his brother's name. Not one stalk of it likes him.
+
+<Alderman Pewk> John Rump embezzled from the treasury, blackmailed the mayor and still holds both the keys and the farm. If that's getting caught, sign me up.
+
+<Tamar, a Treasury Guard> I guard the treasury from thieves. The treasurer walks in every morning. I've raised it with my superiors. He's my superior.
+
+<Quillan, a Letter Reader> Susan Plinket signed her letters "JR" so we'd all blame John Rump. The clever part is he'd done so many other things that it nearly worked.
+
+<Ivor, a Former Believer> Susan Plinket got thrown out of the Mothers Against Alcohol for being too extreme. They RAIDED TOWNS. What did she say at the meeting?
+
+<Oralie, a Former MAMA Treasurer> MAMA stands for Mothers Against Maximilian's Assassination. We were so busy with the name that we never asked who was in charge.
+
+<Fergus, a Former MAMA Sympathizer> We were founded in honor of Maximilian, who froze six men and built a hell in the sky for them. I see now that we could've picked a different fellow.
+
+<Susan Plinket> I plotted a revolution in the very room where they ate their lunch. They noticed because I was being too nice. Let that sit with you.
+
+<Hildy, a Court Gossip> The Kings sentenced Susan Plinket to be Rollo's girlfriend. I'd call it cruel, but I can't work out to which one.
+
+<Basil, a Tavern Hand> Rollo left Wepple because watching him get beaten up gave him "an ick." Poor Wepple lost his money, his ale and his fella in one keg.
+
+<Inga, a Tavern Girl> Folk laugh at Rollo for always changing boyfriends. He just wants somebody to be kind to him. He'll tell you so himself for a Newport.
+
+<Barnaby Trout, a Newport Smoker> If you want a secret out of Rollo, don't threaten him. Hand him a Newport and pull up a chair. Bring a second for the good stuff.
+
+<Old Salty> I've naught to say about Rollo. NAUGHT. An' if ye've got four hours I'll tell ye fuckin' why.
+
+<Rollo> The Kings gave me a girlfriend as a punishment. HER punishment. I've had some time to think about that and I don't care for it.
+
+<Wilda, a Schoolteacher> First the Kings forgot Mayor Thatcher in a cage. Then they put themselves in charge of the town. The children ask me such good questions.
+
+<Nye, a Thatcher Loyalist> Thatcher's father rebuilt this town with his bare hands. His boy brought back the Trials in his honor and crowned the very men who left him to die. I need a drink.
+
+<Lysbeth, a Memorial Gardener> They found him. That's what gets me about Thatcher. They FOUND him.
+
+<Bea, a Killdeath Peak Shepherd> They call it Killdeath Peak and it's really more of a big hill. The name was never about the height.
+
+<Cedric, an Observatory Guide> Fentmaxxer told people he was studying an asteroid. It was an egg. In fairness, he'd have had a harder time getting the permit.
+
+<Rafferty, a Stargazer> Fentmaxxer had a telescope pointed at the heavens and an altar pointed the other way. You can't say the man wasn't thorough.
+
+<Edmond Blackmoor's Admirer> Blackmoor was a famous hunter and he left a note telling folk to follow him, for the beast would surely die by his hand. They followed. They found him. The beast was fine.
+
+<Pru Nettle, a Cloister Pilgrim> The Old Prophet turned away every hero who came for the beast, to save their lives. It was one of the living ones who killed him.
+
+<Ignatius De Montfort> It was the only one of its kind in all the world. They killed it, took what was valuable, and left without a single further question. I think about that daily.
+
+<Ludo, a Beast Skull Pilgrim> There's an altar of skulls inside the great toothed skull and De Montfort's studying who built it. I told him start with who had that many skulls.
+
+<Thistle, a Deer Hunter> There's a giant deer skull in the forest with a crystal floating inside it. I hunt deer. I've been keeping my voice down.
+
+<Neave, a Ravine Diver> Sea monster ribs in a ravine, with an air pocket and a floating crystal inside. And the scholars say "of uncertain purpose." No, really?
+
+<Lind, a Crystal Fancier> Reverend Ravenscroft came to study the beast and never got to see it. Now he's off after the amethyst crystals. At least those hold still.
+
+<Reverend Ambrose Ravenscroft> I was sent to decide if the Cloister Beast was folktale or divine. I could draw no conclusion. The Six have since drawn one for me, with swords.
+
+<Septimus, a Monk Historian> A whole order of monks built the Cloister and then vanished. Some say the Prophet did it. He can't answer now either. It's a very quiet building.
+
+<Oriel, an Armor Collector> Six sets of shrine armor, four pieces each, and nobody knows what happens when you finish one. So naturally six drunks are racing to find out.
+
+<Beck, a Shrine Digger> Monks built the shrines. Somebody else hid armor in them. Then they all disappeared. I'm noticing a pattern with folk who go near shrines, and I go every Brewsday.
+
+<Orlaith, a New Haven Dreamer> New Haven's outside the world, through a door in the Cloister, and the most sacred mystery of our age. The Kings use it to keep their trophies in.
+
+<Tovey, a Locksmith's Apprentice> No one but the Kings is supposed to be able to get into New Haven, and a pale stranger says he's been. I'd change the locks. If anyone knew what the locks were.
+
+<Mossy, a Cloister Neighbor> The Fayte Druids don't like questions about their faith. After decades of folk laughing at them, I can't say I blame them. I'd still like to know about the lights.
+
+<Vesper, a Cloister Gate Pilgrim> The Druids had thousands of followers once. Then the newer gods came along with better parties.
+
+<Meredith, a Beggar's Friend> The Druids took the Cloister and the first thing they did was put the Beggar out. Whatever The Fayte is, it doesn't do lodgings.
+
+<Hector Pym, a Dice Monk> The Six leave their biggest decisions to magical lights in the Cloister wall. When you look at the decisions, it's a comfort to know they weren't thought through.
+
+<Rowley, a Fenwick Path Guide> The Kings stole three ancient bells, rang them in Fenwick, and found the grave of the first brewer of Aleforge. Some folk just bring flowers.
+
+<A Kidnapped Goat Sympathizer> Somebody kidnapped Cumsock and asked for a suit of shrine armor. Pilsner robbed his own friends to pay it. I've been married twice and never been loved like that goat.
+
+<Barnett, a Court Watcher> Pilsner stole armor from Jagerbauhm and Guinnie to save Cumsock, and he couldn't tell a soul why. Then they put him on trial for it. He just kept changing the subject.
+
+<Percy Vane, a Grog Galley Guest> Pilsner stole the armor, and it turned up for sale in Anqoak's own bar. Anqoak bought it back for his friends. Nicest thing he's ever done, and it was at a bar.
+
+<Sewer Annie> Pilsner found a goat in the sewers and named it after a dead farmer. It's sat in on more council meetings than the mayor.
+
+<Cumsock's Admirer> They ask me who's the greatest of all time. Look at him. Look at the horns. It's right there in the word.
+
+<Barnaby Hennessany, a Court Usher> There was no witness, no weapon and no killer named in the Pegbutt case. "Burned to death," it said. The jury took one look at Pilsner and didn't need the rest.
+
+<Judge Buke's Bailiff> The Pegbutt trial had a King for a judge, two Kings accused and two Kings for lawyers. They brought in the jury from outside. That was the only sensible bit.
+
+<Dinah, a Jail Cook> They sentenced Jameson Pilsner to lifetime sobriety. I've read the verdict twice. It didn't say whose lifetime.
+
+<Pegbutt Jr.'s Groom> Pegbutt Jr. does his best, but folk always say "you should've seen his father." It's hard, being the son of the most trusted horse ridden by man.
+
+<Loretta, a Mule Doctor> The Six walked to Pintland with a mule called Shitty McFarts and a half brother called Farty McShits. I'd have walked behind a different party.
+
+<Tobble, a Donkey Breeder> People ask about the great steeds of legend. In Pintland we had Dick Wacker, Skeet Budle and Pissballs. We don't get asked back.
+
+<Gilly, a Tavern Wench> The Six built a tavern together before they ever set foot in Pintland. They built a second one half underwater. You have to admire the focus.
+
+<Hogwilly's Nephew> Hogwilly's was the first tavern the six of them ever built. No crowns, no debts, no dead mayors. Just the six of them and a bar. They ought to have stopped there.
+
+<Marina, a Poopwata Basin Diver> They found a place where a man could breathe underwater, a true wonder of nature, and said "put a bar in it." And do you know, they were right.
+
+<Beppe, a Taverna Cellar Hand> Six men took a delivery of wine to Providence for us. It got there very late and there was much less of it. We've not used them since.
+
+<Guisepee, Vintner of the Taverna> I have always said there are two decent men in Pintland, and their names are Thatcher and Cum. I look forward to hearing how they are.
+
+<A Visitor from the Taverna> Nobody's told Guisepee about Thatcher and John Cum. I had the chance. He was pouring the wine. I said they were well.
+
+<Brokk, a Bjor Hjarta Catacomb Warden> If your spirit is pure, the catacombs under Bar Bastion let you pass. If it isn't, you die. I sweep the entrance. I've never felt the need to go further.
+
+<Lars, a Bjor Hjarta Exile> My people prize purity of spirit above all things. Our catacombs hold a Soulcarver, a Mutilator and a Prince of Sin. We don't bring it up.
+
+<Reinhold's Brother> They'll cast you out of Bar Bastion if you don't smell of stout. I'd call that harsh, but I've been to places that'll cast you out if you do.
+
+<Pavel, a Hermes Foot Hopeful> Spirits of champions from the future drink at Hermes Foot. I'd like to ask them if I ever get in. I suppose the asking's my answer.
+
+<Le Bong Drank's Agent> He's only called on when the situation is truly dire. I've shown him the Aleforge ledger. He's thinking about it.
+
+<Thackeray Moss, a Soul Theorist> The Rot takes your soul and leaves you walking about. You can't die, but you're not quite living. In Providence they call that an Apostle.
+
+<Pansy, a Flower Seller> Only Bonehardy and Pilsner kept their souls under that library. A politician and a drunk. I've had to rethink everything I was taught.
+
+<Umber, a Preacher> The labyrinth breaks your body, your mind and your soul. Pilsner walked out with all three. I'd want to know what condition they were in going down.
+
+<Digger, a Catacomb Guide> They put the Rotted King in a crystal coffin, in a maze, under a catacomb, under a library. And somebody still thought, "let's have a look."
+
+<Culver, a Stonecutter> Over eight hundred men built that labyrinth, and the militia that guarded them killed every one they could to seal it. We raise a cup to them in my trade. One got away. We raise another to him.
+
+<Isembard, a Lagendale Hobbyist> A hundred and thirty eight councilmen, all marked present, and the empire "in good health." That was the last page they ever wrote. I check my own diary twice now.
+
+<Alma, a Nursery Maid> "King of Nothing, King of Bone, walks in the field and walks alone." They found that in the old books. I'd a mind to teach it to the little ones, and then I read the rest of it.
+
+<Bertrand, a Marriage Broker> The Rotted King started out as a husband who got left, and the Elders told him it wasn't their problem. An empire fell. I tell that to every couple who come through my door.
+
+<Alder, a Fenwick Scholar> The only Walker ever forsaken by his mate went to his Elders for justice. They had no rule for it, so they sent him home. It was the worst decision they ever made, and the shortest meeting.
+
+<Silvia, a Worried Herbalist> The Kings killed the Rotted King, all right. And his soul got out. I'd call that half a job, but which half?
+
+<Mavis, a Sleepless Weaver> They say the right heartbreak can turn any Veilwalker into a Veilrunner. So be nice to them. Hold a door. Compliment the hut.
+
+<Hamnet, a Vodkonia Scholar> A whole island was destroyed by one angry Veilwalker, and that's the island they chose for Drake. Who's part Veilwalker. And angry.
+
+<Joachim, a Vodkonia Historian> The people who fled Vodkonia were running for their lives, and Lagendale was told they were invaders. They cheered the man who told them so. He was their king within the year.
+
+<Merrow, a Desert Caravaner> The Great Southern Desert was farmland once. The Third Dynasty was asked what happened and wouldn't say a word. My wife does that. It's never nothing.
+
+<Aldhelm's Rival, a Tome-Hunter> The Guardian was a slave with no name in any record. They gave him the worst job in history and nobody wrote down who he was. That's the part that keeps me up.
+
+<Elric, a Compass Fancier> There's a compass that points at a living descendant of the Rotted Soul. The Kings have got it. I notice nobody's said which way it's pointing.
+
+<Vane, an Antiquarian> The Fortunate Scarab shows a true vision of the future. The Dementing Scarab shows a true vision of the past. I'd have named those the other way round.
+
+<Tomas, a Hollow Urn Potter> You can keep your own soul in the Hollow Urn. You can't be killed, but you feel dreadful. We've a drink that does that at the Tankard.
+
+<Hespera, a Relic Dealer> The Map to the Forbidden Brew stays blank until the man holding it is worthy. The Kings have had it for ages. It's still blank. I'll say no more.
+
+<Bosun Marrow's Brother> Pilsner slept clean through his own initiation into the Windsunk Council. That's the First Pour. You had one job, and it was drinking.
+
+<Morty, a Windsunk Clerk> Captain Jasper says there have always been seven seats on the Windsunk Council. There are nine chairs in the chamber. He's blind, so I haven't liked to press it.
+
+<Captain Bonkers> I've a sealed jar of teeth and they belong to a GHOST! They rattle when it storms! Everyone says I'm mad and then everyone brings in their washing!
+
+<Captain Chugga> My first treasure was a mug that never runs dry. It's seawater. That's the sea for you. Always a catch.
+
+<Captain Handsy> There's no lock that's ever kept out my Velvet Gauntlet. People stopped inviting me to things. I come anyway.
+
+<Tag, a Gullet Gang Swabber> Chugga's said to be the greatest drinker in Shanty Town, and he captained a ship called the BottomAsses. Greatness comes in all shapes.
+
+<Lomas, a Wrecked Bottom> Big Mast Greava went from bilge rat to captain by stealing a whole fleet's worth of plunder. They tell you hard work pays. So does that.
+
+<Red Molly's Quartermaster> Captain Fentkin sacked the Tidecallers' sacred spring in a single tide. It took me longer than that to do the washing up.
+
+<Pike, a Salt Witch> We sail on the Widow's Lantern with a crew called the Salt Witches under a woman wearing the Coral Crown. And folk still ask if the captain's about.
+
+<Cricket Vale, a Harpoon Maker> Gallows Finn sailed a ship called the Hooked Sorrow and came home with the Black Harpoon of Drowned Hollow. Just once I'd like to meet a pirate with a boat called the Pleasant Afternoon.
+
+<Welk, a Fogfondler> Jasper lost his eyes to the great beast and still led a fleet through the Drowned Maze from memory. I can't find the galley with both of mine.
+
+<Lips, a Retired Crewman of the Randy Stiff> Other captains took crowns and idols for their first treasure. Captain Cummer got a Lagendale chamber pot. It's thousands of years old. It's the most historic thing any of them ever sat on.
+
+<Bettany, a Head Bar Serving Girl> Ol' Cummer got the deed to this place from a man called RL, and all he owes for it is one favor. Any time RL likes. He says it like it's good news.
+
+<Fiddler Quayle> Cummer lost his seat to Jasper because Jasper bribed the room. In Shanty Town that isn't a scandal. That's the campaign.
+
+<Keir, a Cliffside Lodger> The Windsunk Council decides who eats, who raids and who goes off the cliffs. I do try to be polite.
+
+<Bones McGill, a Shanty Regular> They moved Shanty's defenses to the Keep and left the Council in the wet cave. I think that was the vote.
+
+<Triple Nip> Shanty Town's got storm mystics, drowned folk, fire fanatics and pirates. Then there's drifters like me. We're the normal ones, and I haven't slept indoors since Goldsun.
+
+<Brae, a Shanty Net Boy> The Coral-eyed spent too long under the sea and came back something less than human. My mum uses it to get me out of the bath.
+
+<Hush, a Shanty Eavesdropper> They say the Ashen Oath are most dangerous when ignored. So I've been waving at everyone in grey. No one's waved back. It's not helping my nerves.
+
+<Marl Toomey, a Bonfire Builder> The Ashen Oath want to purge the Shoals and restore order through fire. In a town made of driftwood and rum. They won't need long.
+
+<Sorrel Finch, a Bay Watcher> First night of Veilfrost, the Ashen Oath take somebody. In Aleforge we light a pipe in the dark for them, whoever they were. Nobody says much.
+
+<Squall Annie, a Storm Reader> Tide Callers read the storms. I asked one if it'd rain. She said the ocean is divine and rewards devotion. So I took a coat.
+
+<Limpet Joe, a Treasure Hunter> The founders hid the Pour Eternal because they feared its power. Or because they feared each other with it. I've met pirates. It was the second one.
+
+<Dregs, a Tavern Sage> Blood from a leviathan, spiritweed and powdered gold. That's the recipe for the Pour Eternal. I've had worse at the Beer Below.
+
+<Fitzroy, an Alamo Regular> Leave your grudges at the door and remember the song. That's the whole law of the Alamo, and it works better than anything Providence ever wrote.
+
+<Pilar, an Alamo Cook> Aleforge shut its doors on Whorehey. Shanty Town asked him what he could offer. Aleforge has the better ale, but I know which town I'd wash up in.
+
+<Ximena, a Southern Exile> Back home, Guapo Testies took power and made sobriety the law. He was a liquor bandit. A LIQUOR bandit. The nerve of the man.
+
+<Dabney, a Bazaar Customer> Patty Lou's cooked all over the world and ended up in the Boney Bazaar with a pet called Squipo. I don't ask which of them does the seasoning.
+
+<Wei, a Roto Noodle Seller> Many think they know who really runs Roto. They all think it's somebody different. That's how you know it's run well.
+
+<Emeric, a Roto Fee Collector> Xi hated taxing sales, so he charged one flat fee a year. A merchant thanked me for it once. I had to sit down.
+
+<Hideo, a Roto Porter> Old Xi was down to his last bit of luck when he sailed into fifty pirate ships. Any other man would've prayed. He opened a shop.
+
+<Tomiko, a Roto Lantern Maker> Nothing's against the law in Roto. Some things are just taboo, so you sell them after dark. I make lanterns. I do very well.
+
+<Bao, a Roto Stilt Mender> For decades Roto didn't need guards, because the pirates protected it. You don't rob the only man who'll buy your stolen goods.
+
+<Lihua, a Roto Tea Seller> Roto's a city with no country, nailed to the bottom of the ocean. People ask if I get homesick. For what? Land?
+
+<Junko, a Roto Stallholder> In Providence the Church tells you what you may sell. In Roto you just pay the fee and mind the taboos. Guess where Goldcoral keeps its real books.
+
+<Osamu, a Yucky Yen Deckhand> The Yucky Yen is shaped like a coin, floats like a cork and it's full of wrestlers. Somebody drew that sober. I refuse to believe otherwise... no, wait. I take that back.
+
+<Taro, a Retired Sumo> On the Yen, two men fight to the death over one vial of the original Clockheart Tonic. I retired. I looked at the vial, and I looked at the other fellow.
+
+<Benny's Cousin> Everyone thinks Benny Blogun got rich by being good at trade. Everyone also thinks he's very friendly with a submarine. I think you should listen to everyone.
+
+<Alfie, a Jui Vuitton Clerk> Somebody rich is paying for the fights on the Yucky Yen, and he'd lose everything in Providence if it came out. That's all I heard. I only sell bags.
+
+<Dunmore, a Roto Warehouseman> Mao Zedingdong doesn't put up with incompetence. That's how you know he's never governed Aleforge.
+
+<Dorian, a Blockade Sailor> Providence blockaded the Gae Strait so Mao couldn't get back to Roto. So now he's stuck on the same bit of land as the rest of us. Well done, everyone.
+
+<Jules, an Inland Peddler> There aren't many buyers inland for what Mao's carrying. A patient smuggler with nowhere to sell. I'd not want to be holding his change.
+
+<Suki, a Roto Umbrella Seller> Mao Zedingdong walked into Providence himself, with the Guard and all Six Kings looking for him, and left with every last crate. That's what I call customer service.
+
+<Seamus's Bruises, as told by a Barber> Bonehardy came round a corner in Providence and ran straight into Mao Zedingdong. First time in a year the mayor's shown up to anything.
+
+<Delphine, a Roto Fence> Pilsner found Mao's stash of Soberries before anyone. Out of six men, the one who found the SOBERRIES was Pilsner. The gods have a sense of humor.
+
+<Quarrie, a Smuggler's Widow> Mao's man got spotted by the Providence Guard at night, and he was dead on the shore by morning. In that line of work the retirement's very sudden.
+
+<Cardinal Addy> I was born to a Shanty Town mother and I rose to the spire of Patmos. Providence calls it the mercy of the unknown gods. Shanty Town calls it the funniest thing that ever happened.
+
+<Jorah, a Bell Tower Boy> Prayer's every three hours, day and night. The Cardinal's voice comes booming out over the whole town. You don't need to believe. You just need to be awake, and you will be.
+
+<Kasper, a Vanity Street Doorman> They do say the Cardinal's still got a bit of pirate's swagger on Bloodwake. Nobody says it on Vanity Street, mind. Sister Bertha lives on every street.
+
+<Hunk the Monk> Hunk protect Cardinal. Hunk walk around tower. Then Hunk walk around tower. People say Hunk not smart. Tower still here.
+
+<Hunk the Monk> Many men want job guarding Cardinal. Hunk stand next to them. Hunk get job.
+
+<Verity, a Tower Cleaner> Hunk the Monk comes from an unknown land of giants. I've never asked if he misses it. He'd tell me the truth, and then I'd have to carry it.
+
+<Sergeant Hark> I am Chief Officer of a Guard protecting a city where half the population has not slept. I would describe morale as "awake."
+
+<Murk, a Hog's Hog Doorman> The Hog's Hog opened when Providence needed a beer most. That was a while ago. Providence still needs one.
+
+<Mireille, a Hog's Hog Regular> Ask ten people why Timmy Twococks left Westpint and you'll get ten answers. The one thing they agree on is it wasn't his idea.
+
+<Bettina, a Theocrat Waitress> Vlad the Kisser wants to be the funniest man in Providence, and he's already the butt of every joke in it. I don't know how to tell him he's halfway there.
+
+<Rachel Zlurs> A nice man says he wants to buy forty belts at double the price, in cash, no questions. My mother said the shop would turn around.
+
+<Undercover Neville, an ASDU Man> We've tried for a week to reach Rachel Zlurs, and she's safe behind Providence's walls. We're trying to WARN her. She thinks we want a discount.
+
+<Clover, a Hot Chocolate Vendor> The Dickstein boy will tell you anything for a hot chocolate. Trouble is you've got to catch him first. I just hold the cup out and brace.
+
+<Fin> Everybody says I've been like this since the divorce. I've been FAST since the divorce. There's a difference.
+
+<Dig Dug, Foreman at the Basin> Most of the gold in the Treasury came out of my mines. Nobody's ever asked me round to look at it.
+
+<Tam, a Mine Guild Digger> Half of Owe Block works for Dig Dug. The other half works for whoever takes it off us on the way home.
+
+<Aberama Bong> I moderate the Shot-Chess Association. The openings are brilliant. The endgames are mostly singing.
+
+<Marco, a Buenacera Waiter> Pope ran with the Crimson Cutters and ran a restaurant, then he sold up to open a pipe shop. Twelve cigars a day. The man retired INTO smoke.
+
+<Enzo, a Vanity Street Cook> Nobody knows how long Pope's got. He says that's true of everybody and lights another one.
+
+<Baba Paku> I will be the first Saint of Owe Block. The road to sainthood is long, and it is expensive, so please look at these knives.
+
+<Imre, a Paint Supplier> The Cardinal ordered a prophetic painting years ago and George O'Queef won't show it to anyone. If it's a prophecy, I hope he finishes before it happens.
+
+<Friar Leo> Half the forbidden documents concern the Monk Who Ne'er Slumber'd. I'd tell you more, but then I'd have to file you with them.
+
+<Zara, of the Seaside Circus> The Seaside Circus beat the Crimson Cutters with three Liquor Kings in blue and two in red. I'd call it strategy, but it was Wagwan who picked the teams.
+
+<Bobbin, an Owe Block Barber> Wagwan took one look at the Kings, worked out who each of them was, and split them into gangs. Aleforge had them a year and still hasn't done that.
+
+<Mistress Fennimore, an Owe Block Landlady> King Guinnie was the terror of the gang wars and left Owe Block with hardly a coin. All that killing. He never thought to check a pocket.
+
+<Keisha, a Stank Tank Hostess> Jack Anqoak did one freestyle at the Stank Tank and the Chronicle printed it. Now he's a poet. That's all it takes, apparently.
+
+<Officer Brandt, Owe Block Police> King Seamus sold his relics to the library and walked out of Owe Block the richest of the lot, and a citizen of Providence besides. The mayor of Aleforge. Think about that one.
+
+<Roan, a Mickey's Pipe Club Regular> Pilsner died first in the mines, lost everything, and hired a man to kill Bonehardy over it. They're still friends. I can't get my brother to return a ladder.
+
+<Nolan, a Pepper Trader> King Buke collected more relics than anyone in Owe Block and got the first Black Pepper Dividend. We always said he was a simple fisherman. He let us.
+
+<Magnus, a Hoegaarden Embassy Doorman> Gobbler sent the law after the Kings, and we took them in. It's a library embassy. I'd only ever stamped returns.
+
+<Delroy, a Durag Seller> Red for the Cutters, blue for the Circus. I sell both. I've got a purple one at home and I'm never putting it on.
+
+<Isolde, an Owe Block Pilgrim> A Sexton of the Church was secretly praying to the Veilwalkers, and it was six drunks who caught him. I don't know who that's more embarrassing for.
+
+<Lucian, a Tithe Payer> The tithe in Owe Block dropped from half to a quarter after Gobbler fell. I'd like to thank the Liquor Kings. I'd like to do it quietly and from a distance.
+
+<Brother Clement, a Friar> On the Day of Hollow Tongues, the Church lets everyone gossip about the Kings and calls it devotion. Best attended service of the year.
+
+<Gilda's Assistant, a Hollow Ledger Friar> If enough folk believe a rumor on Hollow Tongues, Providence treats it as prophecy. So be careful what you say about Pilsner. It'll come true, and he'll enjoy it.
+
+<Brother Fenn, a Circ> We make the tonic by chant and by sweat in hidden vats. People ask what's in it. I say devotion. They ask what else. I say more devotion.
+
+<Prosper, a Red Tide Sailor> At the Festival of the Red Tide we pour good tonic into the sea to bless next year's tonic. My father says that's faith. My mother says it's waste. They've not spoken since Goldsun.
+
+<Calloway, a Shorelan Ban Historian> Aleforge banned Clockheart Tonic for hundreds of years, and it took one blackmailed Liquor King to bring it back. Shorelan Herb did ONE thing in his whole reign, and Bonehardy undid it.
+
+<Prynne, a Tonic Merchant> The real Clockheart Tonic is guarded by the Cardinal. The bootleg stuff's legal in Aleforge. One keeps you awake for God, the other keeps you awake for no reason.
+
+<Osric, a Theology Student> The Monk was thrown out of Aleforge, drank a great deal of his own tonic, and had a vision telling him to found a city. I'm not saying anything. I'm just reading it in order.
+
+<Oda's Sister> Half of Providence never sleeps and hands over half its pay. My brother-in-law calls it the good life. His eye twitches when he says it.
+
+<Rosalind, a Providence Seamstress> By day the whole town's all order and prayer. Then the Hangover bell goes, and I've seen a Friar cry on a blacksmith. We don't discuss it. It's in the pattern of the week.
+
+<Greta, a Providence Merchant> The Church decides what I may make and what I may sell. It hasn't yet decided what I may think, so I do that very quietly.
+
+<Buke's Old Shipmate> They found Buke as a baby in the bottom of an empty whiskey barrel. The question nobody asks is who emptied it.
+
+<Merrion, a Village Elder> Buke wouldn't take milk or water as a baby. Only brew. By four he was loading cargo ships. I've stopped giving out advice about children.
+
+<Annis, a Beekeeper> Buke was the best fisherman in his village till a bottle washed up with a note promising adventure. That's all it took. My husband gets notes like that. I burn them.
+
+<Nessie Tarn, a Love Letter Writer> Buke says he once had a love the ocean itself resented. The details change with every telling, but he always looks at the water when he gets to that part.
+
+<Hestia, a Fish Counter> A great bird snatched Buke by the britches while he was breaking camp with the best catch of his life. Everyone asks about the bird. He only ever talks about the fish.
+
+<Nola, a Net Weaver> A King of Aleforge wrote an ode to the chancellor's backside. My mother asked what we're paying them for. I said that. We're paying for that.
+
+<Sigurd, a Rope Splicer> Buke killed Maximilian himself, after all that man put them through. He'll tell you about the fish before he'll tell you about that.
+
+<Tillie, a Hatmaker> Maximilian watched the Kings kill his mother, and he spent centuries building a hell to put them in. You can say he was wrong. You can't say he didn't have follow-through.
+
+<Seward, an Ice Cutter> Maximilian slept four years in ice for every year he worked. And they call ME lazy.
+
+<Nora Finch, an Orphanage Matron> The Kings killed every last one of the MAA but one child behind a rock. That child grew up. Children do that. Somebody ought to have checked the rock.
+
+<Odell, a Stargazer> The Kings say they fought a war in a ship above the sky. I've looked up every night of my life. I keep thinking about how someone could've been looking down.
+
+<Dimitri's Gravekeeper> The stone says "Dimitri: The Space Boy." He knew coming home would kill him, and he was delighted to see it anyway. I keep the wheat back off the letters.
+
+<Harmon, a Locksmith> Dimitri had been told the Kings were the worst criminals ever to roam the Isles. He watched them from the air vents to make up his own mind. Then he picked Jagerbauhm. Clever boy.
+
+<Lettice, a Farmer's Wife> There's a boy buried out in the Cumstead who came from past the stars. Jagerbauhm brought him home. I don't make jokes about Jagerbauhm any more. Well. Fewer.
+
+<Hollis, an Aleforge Sewer Man> Jagerbauhm was born in Shanty, raised in Providence and crowned in Aleforge. Three towns, and every one of them says he's from one of the others.
+
+<Bryony, a Crown Polisher> Jagerbauhm hid his drinking from the Church for a year before he ran off. You try being drunk in a town where nobody sleeps. That takes talent.
+
+<Pia, a Voter> At the debate, they all talked about their plans. Jagerbauhm's plan was a school where the classroom is a bar. I've never wanted to learn so much.
+
+<Hewitt, an Election Watcher> Five Liquor Kings lost to Seamus Bonehardy for mayor, and he hasn't been seen at a town hall since. Imagine losing to an empty chair.
+
+<Lisbet, a Debate Goer> Jack Anqoak ran for mayor promising to bring embezzlers to justice. The man who took a brewer's whole stock with his fists. He said it with a straight face, too.
+
+<Alton, a Campaign Volunteer> Pilsner's plan for the economy was a shorter work week and a mandatory drinking break at noon. They called it unserious. I've read the other plans. They were just longer.
+
+<Hyacinth, a Museum Supporter> King Buke wanted a museum with an exhibit for Thomas Thatcher. He said leaving him was the worst thing he ever did. The others don't bring it up. He did.
+
+<Garnet, a Bond Buyer> Aleforge sold bonds to pay for the last bonds, at a worse rate each time. In Roto we have a word for that. We say it after dark.
+
+<Dorrit, a Barrel Inspector> We bought our barrels from Roto for years before one of the Kings asked if we could make our own. It's a town of BREWERS. With COOPERS.
+
+<Gunnhild, a Guild Smith> The Kings made guilds for the miners and the craftsmen, and overnight there was work for everybody. I'd praise them more, but I've got work.
+
+<Neville, a Scroll Copyist> They handed the Six an economic scroll so long that they had to cut it up and share it out. That's not a joke, that's how the town was governed.
+
+<Hob Tanner, a Castle Porter> Drake left the Kings in charge with a letter that said "please don't mess this up." I think about the hope in that letter.
+
+<Clorinda, a Royal Gossip> The Six voted to put up a monument to the Six. It's the only thing they've ever finished discussing.
+
+<Verna, a Castle Florist> Guinnie's first words to Susan Plinket in council don't bear repeating. Later on he went and found out her favorite flower. That's Guinnie all over. Wrong order, right idea.
+
+<Tremaine, a Fencing Master> They told Guinnie to burn a village near Fenwick and he turned his blade on his own captain. He's a deserter. I've known decorated men I'd trust less.
+
+<Corporal Hask, a Retired Soldier> If the army had ever caught Guinnie, there was a noose waiting. Now he's a King. There's a lesson there, and I hope my old regiment never learns it.
+
+<Dewi, a Shepherd> Guinnie says he drinks deep, watches close and never forgets a face. Two of those are true by midnight.
+
+<Marl, a Shanty Doorman> Guinnie worked the doors at the roughest taverns in Shanty before he was King. A bouncer who became the reason you need one.
+
+<Leocadia, a Puzzle Maker> They were lost in Maximilian's trap, with death round every corner, and Jack Anqoak was solving the puzzles. Say what you like. The man's a crook with a very good head.
+
+<Barty Fizz, a Gyntonick Tavernkeep> Jack robbed a Commodore, blamed his brother and ran off with the scarf. The purse I understand. It's the scarf that shows you who he is.
+
+<Rum Anqoak's Barmaid> Rum was sitting there with his gin, knowing nothing, when Jack pointed at him. He came home bloody and locked the door. I'd have locked it too.
+
+<The Commodore's Valet> A man asked the Commodore about his lovely scarf, bought him a drink, and robbed him halfway through the answer. That's what you get for having nice things and good manners.
+
+<Mordaunt, a Gaymen Isles Accountant> Rich men store their riches with us until the money can't be traced. I'm not allowed to say who. But he's got a crown, and he calls it aggressive mercantilism.
+
+<A Grog Galley Regular> The Grog Galley's a shipwreck in a cave off Vodkonia, invitation only. And the barman's the fellow the owner robbed. You do feel you ought to tip.
+
+<Sable Quint, a Ship's Tailor> Jack Anqoak's looking for a worthy crew. The last thing he looked for in earnest was under that library, and it cost him his soul. I'm staying in tailoring.
+
+<Clementine, a Library Patron> Jack Anqoak spent weeks in the Hoegaarden library, and we all said he was only there to drink. He was. He also found the lost labyrinth. A man can do two things.
+
+<Bristow, a Cave Guide> Gilligan failed eleven expeditions, then he found the gold on the twelfth and drew a pistol on his own navigator. Success ruins people.
+
+<Elfrida, a Castaway> Bonehardy was born on an island for marooned mutineers. Both his parents were there for refusing to follow orders. You can't say he didn't get it from somewhere.
+
+<Orson, a Roto Bounty Broker> Gilligan swore he'd spend every doubloon in that cave on seeing Bonehardy dead. Bonehardy's response was to become the most public man in Aleforge. And then never appear in public.
+
+<Rue, a Tavern Poet> Some say "Ode to the Six" is Bonehardy's way of saying goodbye to politics. I didn't know he'd said hello.
+
+<Biddy, a Tavern Cat Feeder> The townsfolk keep noting the mayor's presence in taverns and his absence at town hall. Hold town hall in a tavern, then. I can't be the only one who's thought of it.
+
+<Amity Ale, a Coors Golden Cousin> On the Coors Golden Isles we'll drink anything on this earth but an IPA. Nobody remembers why. Everyone was too drunk to explain it.
+
+<Pastor Dregs> Pilsner was taught never to abuse alcohol, because it's far too wonderful. So he toasts every glass in its own honor. I've had worse sermons.
+
+<Eudora, a Diviner> His parents told Pilsner that the meaning of "JP" would reveal itself in time. He waited years. It was a beer. I don't know what he was expecting.
+
+<Prentice, a Life Insurance Man> I looked into a policy for Jameson Pilsner. I asked for his cause of death. He said "which?"
+
+<Ignace, a Funeral Piper> Pilsner vowed to drink until he joined his parents in the heavenly brew. He's been to the door a few times now. He keeps coming back for his hat.
+
+<Ivy, a Drycup Forager> Six strangers met at one campfire in Drycup Forest. One had been dropped by a bird, one was running from the navy, and one had no idea how he'd got there. That's not fate. That's Drycup.
+
+<Captain Crawdad> I organized the militia against a horde from another dimension, and they rewarded me with a submarine. I say rewarded. It's very small.
+
+<Constable Orla Dunmore, an ASDU Officer> The Hook, Line and Sinker is out in the Southern Blocean, looking into the Bellows folk. We sent a detective in a submarine. Aleforge doesn't do subtle, but it does do quiet.
+
+<Drummond, a Militia Sergeant> The Aleforge Militia can handle a small group. Anything larger, and we become the small group.
+
+<George Big Bush> People ask why I'd put a tavern in the deepest part of the thickest forest in Pintland. You found it, didn't you?
+
+<Keg Minster, a Thorny Thicket Bartender> The Thorny Thicket's deep in the Thiccy Forest and staffed by a Beer Getta, a Puke Fartson and a Cheddar. If you've come this far, you've no right to be picky.
+
+<Wren Hollow, a Fenwick Visitor> The Veilwalkers have no name for themselves and see no need of one. We got so uncomfortable about it that we gave them several.
+
+<Bracken, a Fenwick Guide> They call us "the flesh born." I've been called worse by my own mother, and she's one too.
+
+<Elsie, a Fisherwife of Fenwick's Edge> Fenwick was only ever meant to be a temporary camp. It's older than every town round it. I'm the same with my sister's spare room.
+
+<Ines, an Herbalist of the Brush> Folk call the Veilwalkers "dumb monks in the cave" right up until their child gets a fever no one's ever seen. Then it's "mystics." I've noticed that.
+
+<Oswyth, a Promise Keeper> Veilwalkers trade for promises instead of gold. I went in for a fishing rod and came out trying to be a better person. I'd have rather paid.
+
+<Pell, an Earthen Veil Celebrant> Night of the Earthen Veil, you don't log and you don't fish. You plant something and give thanks. It's the one holiday I can remember the next day.
+
+<Thane, a Botanist> Some say the Aelders are dying of loneliness, planted so far apart that they forgot how to talk to each other. I went home and wrote to my brother.
+
+<Twigsy, a Hollowborn Exile> Hollowborn children learn to walk on branches before they learn to walk. You ground people have it so easy. You fall over and you're already there.
+
+<Arbor, a Hollowborn Elder> Ask three of us why we never touch the ground and you'll hear of a rot, an oath and an old habit. We agree on the main point, which is up.
+
+<Senna's Brother, a Sapwell Regular> We've rainwater, gardens, goats and a tavern, and it's all in one tree. You've got the whole ground down there and you still can't pay your debts.
+
+<Fallon, a Factory Watchman's Daughter> The brightest minds in the world built a door to anywhere, and they got hell. My dad always said, "just take the boat."
+
+<Scrimshaw, an Orchenk Scavenger> The Factory's still oozing green sludge and the portal hum never stops. And there's a market in Roto for bits of it. People will buy anything if you say it's cursed.
+
+<Hesper, an Apothecary> The pig man said he'd turn a heckler into a cautionary tale, and that man woke up with a frog. Say what you like about thirty percent, it only takes one.
+
+<Rolf, a Tavern Heckler> I heard Exavian's wagon wheel broke in the Brandywine Brush and he had to ask the Kings to help him fix it. He can turn a man's pride into a frog and he can't fix a wheel?
+
+<Grisel, a Trapper> Exavian never stays in a town long enough for the novelty to wear off. There's a mayor who could learn from that. In reverse.
+
+<Gethin, a Forest Trapper> Nobody knows if Exavian's one of a whole people or just the one pig. I didn't like to ask. I'd come for a fortune, not his life story.
+
+<Wilkin, a Miller of West Pint> You call it unmapped. You call it untamed. We call it West Pint, and it was the middle of the world when you lot were fog.
+
+<Ebba, a Bone Pond Angler> Boner's not spoken to any man in living memory. I fish next to him at Bone Pond. Best company in the Isles.
+
+<Barnabas, a Brewers Lane Drunk> They call it the Vanishing House. If you know its real name, you're the first. Keep it to yourself. I've had a long day.
+
+<Marnie Vale, a Map Reader> The map says "The Dread Marrows: a region of dread and mystery." Thank you, map. Very useful. I'll go round.
+
+<Ivar, a Dead Man Hallows Wrecker> Dead Man Hallows is full of shipwrecks, and it's on the way to Vodkonia. Between the name and the wrecks, I'd say we've been warned.
+
+<Odo, a Blodello Bridge Toll-Keeper> Blodello Bridge runs from Shanty Town to Providence. You can watch a man's language improve as he crosses it.
+
+<Ferris, a Lamplighter> The CockPowers have kept the clock for generations, and some say the family's from Vodkonia. Nobody knows much about them. All we know is they're punctual.
+
+<Corky, a Bazzar Fishmonger's Boy> We get ghouls, ghosts, goblins, gnomes and fairies at the Aleforge Bazzar. The ones I worry about are the merchants from Providence. They smile, but they don't blink.
+
+<Judith, a Bar Boosy Barmaid> Aleforge has the Tankard, the Boner Bar, Bar Boosy and a secret one under the inn. Then they ask why nobody finished the paperwork.
+
+<Mopsy, an Owe Block Newsie> The Beer Below is one of the only places in Providence to get something like a beer. It's IPA. I've seen men walk down those stairs with hope.
+
+<Jenkin, a Pilgrimage Crawler> Rules of the Unholy Pilgrimage: a beer in every bar in the Isles, and don't stop till you're done or your body is. I've never met anyone who was done.
+
+<Meg, a Beggars Dance Instructor> The founders danced with the Brewmaster Deity after they saved him, and we've been doing the Beggars Dance ever since. He was a god of revelry. He won't mind your footwork.
+
+<Edwy, a Brewmasters Eve Mourner> Every pint on Brewmasters Eve saves a soul from the Well. It's the only night my wife tells me to have another.
+
+<Colby, a Shell Tavern Regular> Hoppy Holidays is when every pirate in the Isles puts his grudges down and shares a table in a dead monster. I get a bit weepy about it.
+
+<Tuppence, a Shanty Drinker> Order wine on Beer Day in Shanty Town and they won't hit you. They'll just look disappointed. I'd rather be hit.
+
+<Livia, a Liquor Day Reveler> Even Providence has a bit extra tonic on Liquor Day. That's a whole town of people who don't sleep, having seconds.
+
+<Old Salty> The Six this, the Six that. In my day we had ONE captain, he was a right bastard, an' ye knew where to fuckin' find him!
+
+<Old Salty> I limp 'cause of a kraken an' I cough 'cause o' the pipe. The kraken's dead. The pipe's winnin'.
+
+<Old Salty> Two things I love, grog an' tobacco. Two things I hate, the law an' these soft new pirates an' their fuckin' modern ways.
+
+<Old Salty> A Cardinal from Shanty, a mayor from a mutineers' island, an' a king from a barrel. An' they won't let ME on the Council!
+
+<Glub Tuppus Wepple> I gambled away another man's money. I've no defense. But I agreed to work in that cave for one reason, and it's to see my ale poured properly.
+
+<Ros, a Brewer's Apprentice> Wepple could've walked away after Anqoak took everything. He went to work for him instead, just to look after the brew. That's not weakness. That's a brewer.
+
+<Mr. BBL> I was the first to notice the treasurer, the sludge and the manuscripts. History will remember me from behind.
+
+<Leofric, a Castle Footman> The chancellor's against corruption, against self-enrichment and for the good of the town. He's the only honest one in the castle, and all anyone's written about is his trousers.
+
+<Bucket> Bucket thinks about it a lot! Six Kings! One goat! One chancellor! Who does the work! Bucket has checked! It's the chancellor!
+
+<Seamus Bonehardy's Neighbor> There's a sense of calm in Aleforge these days, and most folk support the mayor. Turns out if you do nothing at all, nothing goes wrong.
